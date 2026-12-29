@@ -1,0 +1,2015 @@
+[
+ {
+  "year": 2026,
+  "venue": "Transactions on Graphics",
+  "title": "A practical partitioner for distributed simulations on sparse dynamic domains using optimal transport",
+  "authors": "Joel Wretborn, Marcus Schoo, Noh-hoon Lee, Christopher Batty, Alexey Stomakhin",
+  "links": [
+   [
+    "/videos/a-practical-partitioner-for-distributed-simulations-on-sparse-dynamic-domains-using-optimal-transport",
+    "Paper and Supplemental Video"
+   ]
+  ],
+  "id": 0,
+  "slug": "2026-a-practical-partitioner-for-distributed-simulations-on-sparse-dynamic",
+  "files": [
+   {
+    "url": "https://www.wetafx.co.nz/assets/Uploads/PDFs/2026_Power_partitioner_v09.pdf",
+    "name": "2026-a-practical-partitioner-for-distributed-simulations-on-sparse-dynamic.pdf"
+   }
+  ],
+  "video": "jSfscOjH33g",
+  "page": "https://www.wetafx.co.nz/videos/a-practical-partitioner-for-distributed-simulations-on-sparse-dynamic-domains-using-optimal-transport"
+ },
+ {
+  "year": 2025,
+  "venue": "Eurographics 2025",
+  "title": "A Unified Multi-scale Method for Simulating Immersed Bubbles",
+  "authors": "Joel Wretborn, Alexey Stomakhin and Christopher Batty.",
+  "links": [
+   [
+    "/videos/a-unified-multi-scale-method-for-simulating-immersed-bubbles",
+    "Paper and Supplemental Video"
+   ]
+  ],
+  "id": 1,
+  "slug": "2025-a-unified-multi-scale-method-for-simulating-immersed-bubbles",
+  "files": [
+   {
+    "url": "https://www.wetafx.co.nz/assets/Uploads/PDFs/2025-A-unified-multi-scale-method-for-simulating-immersed-bubbles.pdf",
+    "name": "2025-a-unified-multi-scale-method-for-simulating-immersed-bubbles.pdf"
+   }
+  ],
+  "video": "dMrh4WSrowA",
+  "page": "https://www.wetafx.co.nz/videos/a-unified-multi-scale-method-for-simulating-immersed-bubbles"
+ },
+ {
+  "year": 2025,
+  "venue": "SIGGRAPH 2025",
+  "title": "Stabilizing Impossible Collisions with Loki",
+  "authors": "Xiao Zhai, Eston Schweickart, Jefri Haryono, Nikolay Illinov and Andrea Merlo",
+  "links": [
+   [
+    "/videos/stabilizing-impossible-collisions-with-loki",
+    "Paper and Supplemental Video"
+   ]
+  ],
+  "id": 2,
+  "slug": "2025-stabilizing-impossible-collisions-with-loki",
+  "files": [
+   {
+    "url": "https://www.wetafx.co.nz/assets/Uploads/PDFs/talk.pdf",
+    "name": "2025-stabilizing-impossible-collisions-with-loki.pdf"
+   },
+   {
+    "url": "https://www.wetafx.co.nz/assets/Uploads/PDFs/Stabilizing_Supplement.pdf",
+    "name": "2025-stabilizing-impossible-collisions-with-loki-2.pdf"
+   }
+  ],
+  "video": "Mvmgs11y_48",
+  "page": "https://www.wetafx.co.nz/videos/stabilizing-impossible-collisions-with-loki"
+ },
+ {
+  "year": 2024,
+  "venue": "SIGGRAPH ASIA '24",
+  "title": "Differentiating Variance for Variance-Aware Inverse Rendering",
+  "authors": "Kai Yan, Vincent Pegoraro, Marc Droske, Jirí Vorba and Shuang Zhao",
+  "links": [
+   [
+    "https://dl.acm.org/doi/10.1145/3680528.3687603",
+    "Available from the ACM DL"
+   ]
+  ],
+  "id": 3,
+  "slug": "2024-differentiating-variance-for-variance-aware-inverse-rendering",
+  "files": [],
+  "video": null,
+  "page": "https://dl.acm.org/doi/10.1145/3680528.3687603"
+ },
+ {
+  "year": 2024,
+  "venue": "SIGGRAPH '24",
+  "title": "Art Directable Underwater Explosion Simulation",
+  "authors": "Sean Flynn, Alexey Stomakhin, Joel Wretborn and Daniel White.",
+  "links": [
+   [
+    "/videos/art-directable-underwater-explosion-simulation",
+    "Paper and Supplemental Video"
+   ]
+  ],
+  "id": 4,
+  "slug": "2024-art-directable-underwater-explosion-simulation",
+  "files": [
+   {
+    "url": "https://www.wetafx.co.nz/assets/Uploads/PDFs/2024-Art-Directable-Underwater-Explosion-Simulation.pdf",
+    "name": "2024-art-directable-underwater-explosion-simulation.pdf"
+   }
+  ],
+  "video": "XrO-izFfWII",
+  "page": "https://www.wetafx.co.nz/videos/art-directable-underwater-explosion-simulation"
+ },
+ {
+  "year": 2024,
+  "venue": "Computational Visual Media",
+  "title": "A Multi-scale Yarn Appearance Model with Fiber Details",
+  "authors": "Apoorv Khattar, Junqiu Zhu, Emiliano Padovani, Jean-Marie (Max) Aubry, Marc Droske, Lin-Qi Yan, Zahra Montazeri",
+  "links": [
+   [
+    "/assets/Uploads/PDFs/2024_A-Multi-scale-Yarn-Appearance-Model-with-Fiber-Details.pdf",
+    "Download PDF"
+   ]
+  ],
+  "id": 5,
+  "slug": "2024-a-multi-scale-yarn-appearance-model-with-fiber-details",
+  "files": [
+   {
+    "url": "https://www.wetafx.co.nz/assets/Uploads/PDFs/2024_A-Multi-scale-Yarn-Appearance-Model-with-Fiber-Details.pdf",
+    "name": "2024-a-multi-scale-yarn-appearance-model-with-fiber-details.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2023,
+  "venue": "Arxiv.org",
+  "title": "Robust Average Networks for Monte Carlo Denoising",
+  "authors": "Javor Kalojanov (Unity/Wētā Digital), Kimball Thurston (Wētā FX) Video illustration here.",
+  "links": [
+   [
+    "https://youtu.be/BtAPOlaWKNA",
+    "Video illustration here"
+   ],
+   [
+    "https://arxiv.org/pdf/2310.04080.pdf",
+    "Available from arXiv.org"
+   ]
+  ],
+  "id": 6,
+  "slug": "2023-robust-average-networks-for-monte-carlo-denoising",
+  "files": [
+   {
+    "url": "https://arxiv.org/pdf/2310.04080.pdf",
+    "name": "2023-robust-average-networks-for-monte-carlo-denoising.pdf"
+   }
+  ],
+  "video": "BtAPOlaWKNA",
+  "page": null
+ },
+ {
+  "year": 2023,
+  "venue": "DigiPro '23",
+  "title": "Pahi: A Unified Water Pipeline and Toolset",
+  "authors": "Alexey Stomakhin, Steve Lesser, Joel Wretborn, Sean Flynn, Johnathan Nixon, Nicholas Illingworth, Adrien Rollet, Kevin Blom and Douglas McHale",
+  "links": [
+   [
+    "/videos/pahi-a-unified-water-pipeline-and-toolset",
+    "Paper and Supplemental Video"
+   ]
+  ],
+  "id": 7,
+  "slug": "2023-pahi-a-unified-water-pipeline-and-toolset",
+  "files": [
+   {
+    "url": "https://www.wetafx.co.nz/assets/Uploads/PDFs/2023-Pahi-A-unified-water-pipeline-and-toolset.pdf",
+    "name": "2023-pahi-a-unified-water-pipeline-and-toolset.pdf"
+   }
+  ],
+  "video": "ufupe0YLVA0",
+  "page": "https://www.wetafx.co.nz/videos/pahi-a-unified-water-pipeline-and-toolset"
+ },
+ {
+  "year": 2023,
+  "venue": "SIGGRAPH '23",
+  "title": "Avatar: The Way of Cloth, Hair, and Coupled Simulation",
+  "authors": "Xiao Zhai, Eston Schweickart, Nikolay Ilinov, Joel Wretborn, Alexey Stomakhin, John Homer, Jefri Haryono and Julian Butler",
+  "links": [
+   [
+    "/videos/avatar-the-way-of-cloth-hair-and-coupled-simulation",
+    "Paper and Supplemental Video"
+   ]
+  ],
+  "id": 8,
+  "slug": "2023-avatar-the-way-of-cloth-hair-and-coupled-simulation",
+  "files": [
+   {
+    "url": "https://www.wetafx.co.nz/assets/Uploads/PDFs/2023-The-way-of-hair-cloth-and-coupled-simulation.pdf",
+    "name": "2023-avatar-the-way-of-cloth-hair-and-coupled-simulation.pdf"
+   },
+   {
+    "url": "https://www.wetafx.co.nz/assets/Uploads/PDFs/creaturesSupplemental_final.pdf",
+    "name": "2023-avatar-the-way-of-cloth-hair-and-coupled-simulation-2.pdf"
+   }
+  ],
+  "video": "iMfFAoRKUT4",
+  "page": "https://www.wetafx.co.nz/videos/avatar-the-way-of-cloth-hair-and-coupled-simulation"
+ },
+ {
+  "year": 2023,
+  "venue": "SIGGRAPH '23",
+  "title": "Fire and Explosions in Avatar: The Way of Water",
+  "authors": "John Edholm, Alexey Stomakhin, Rahul Deshprabhu, David Caeiro, Cebrian Florian Hu and Caitlin Pope",
+  "links": [
+   [
+    "/videos/fire-and-explosions-in-avatar-the-way-of-water",
+    "Paper and Supplemental Video"
+   ]
+  ],
+  "id": 9,
+  "slug": "2023-fire-and-explosions-in-avatar-the-way-of-water",
+  "files": [
+   {
+    "url": "https://www.wetafx.co.nz/assets/Uploads/PDFs/siggraph2023_fire-1.pdf",
+    "name": "2023-fire-and-explosions-in-avatar-the-way-of-water.pdf"
+   },
+   {
+    "url": "https://www.wetafx.co.nz/assets/Uploads/PDFs/siggraph2023_fire_tech-1.pdf",
+    "name": "2023-fire-and-explosions-in-avatar-the-way-of-water-2.pdf"
+   }
+  ],
+  "video": "pyrIkjexJB4",
+  "page": "https://www.wetafx.co.nz/videos/fire-and-explosions-in-avatar-the-way-of-water"
+ },
+ {
+  "year": 2023,
+  "venue": "SIGGRAPH '23",
+  "title": "Pandora in Motion: Plant Simulation in the Avatar Sequels",
+  "authors": "Alex Nowotny, Steve Lesser, Christopher J. Dean, Eston Schweickart, Sebastian H. Schmidt, David Caeiro",
+  "links": [
+   [
+    "/videos/pandora-in-motion-plant-simulation-in-the-avatar-sequels",
+    "Paper and Supplemental Video"
+   ]
+  ],
+  "id": 10,
+  "slug": "2023-pandora-in-motion-plant-simulation-in-the-avatar-sequels",
+  "files": [
+   {
+    "url": "https://www.wetafx.co.nz/assets/Uploads/PDFs/plantsPaper.pdf",
+    "name": "2023-pandora-in-motion-plant-simulation-in-the-avatar-sequels.pdf"
+   }
+  ],
+  "video": "O_Srp8L7hdM",
+  "page": "https://www.wetafx.co.nz/videos/pandora-in-motion-plant-simulation-in-the-avatar-sequels"
+ },
+ {
+  "year": 2023,
+  "venue": "SIGGRAPH '23 COURSE",
+  "title": "Path tracing in Production: The Path of Water",
+  "authors": "Marc Droske, Johannes Hanika, Jirí Vorba, Andrea Weidlich and Manuele Sabbadin",
+  "links": [
+   [
+    "https://jo.dreggn.org/home/2023_path_of_water.pdf",
+    "Download Course Notes (PDF - external site)"
+   ]
+  ],
+  "id": 11,
+  "slug": "2023-path-tracing-in-production-the-path-of-water",
+  "files": [
+   {
+    "url": "https://jo.dreggn.org/home/2023_path_of_water.pdf",
+    "name": "2023-path-tracing-in-production-the-path-of-water.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2023,
+  "venue": "EGSR '23",
+  "title": "A Practical and Hierarchical Yarn-based Shading Model for Cloth",
+  "authors": "Jinqiu Zhu, Zahra Montazeri, Jean-Marie (Max) Aubry, Lin-Qi Yan and Andrea Weidlich",
+  "links": [
+   [
+    "/assets/Uploads/PDFs/2023_A-Practical-and-Hierarchical-Yarn-based-Shading-Model-for-Cloth.pdf",
+    "Download PDF"
+   ]
+  ],
+  "id": 12,
+  "slug": "2023-a-practical-and-hierarchical-yarn-based-shading-model-for-cloth",
+  "files": [
+   {
+    "url": "https://www.wetafx.co.nz/assets/Uploads/PDFs/2023_A-Practical-and-Hierarchical-Yarn-based-Shading-Model-for-Cloth.pdf",
+    "name": "2023-a-practical-and-hierarchical-yarn-based-shading-model-for-cloth.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2023,
+  "venue": "SIGGRAPH '23",
+  "title": "Bodyopt - A Character Deformation Pipeline For Avatar: The Way of Water",
+  "authors": "Christoph Sprenger, Tobias Mack, Alexey Stomakhin and Florian Fernandez",
+  "links": [
+   [
+    "/videos/bodyopt-a-character-deformation-pipeline-for-avatar-the-way-of-water",
+    "Paper and Supplemental Video"
+   ]
+  ],
+  "id": 13,
+  "slug": "2023-bodyopt-a-character-deformation-pipeline-for-avatar-the-way-of-water",
+  "files": [
+   {
+    "url": "https://www.wetafx.co.nz/assets/Uploads/siggraph2023_bodyopt.pdf",
+    "name": "2023-bodyopt-a-character-deformation-pipeline-for-avatar-the-way-of-water.pdf"
+   }
+  ],
+  "video": "l4TFOSwATZU",
+  "page": "https://www.wetafx.co.nz/videos/bodyopt-a-character-deformation-pipeline-for-avatar-the-way-of-water"
+ },
+ {
+  "year": 2022,
+  "venue": "SIGGRAPH '22 COURSE",
+  "title": "Practical Aspects of Spectral Data in Digital Content Production",
+  "authors": "Andrea Weidlich, Chloe Legendre, Carlos Aliaga, Christophe Hery, Jean-Marie (Max) Aubry, Jirí Vorba, Daniele Siragusano and Richard Kirk",
+  "links": [
+   [
+    "/assets/Uploads/PDFs/sig-course-2022.pdf",
+    "Download Course Notes (PDF)"
+   ]
+  ],
+  "id": 14,
+  "slug": "2022-practical-aspects-of-spectral-data-in-digital-content-production",
+  "files": [
+   {
+    "url": "https://www.wetafx.co.nz/assets/Uploads/PDFs/sig-course-2022.pdf",
+    "name": "2022-practical-aspects-of-spectral-data-in-digital-content-production.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2022,
+  "venue": "SIGGRAPH '22",
+  "title": "Loki: A Unified Multiphysics Simulation Framework for Production",
+  "authors": "Steve Lesser, Alexey Stomakhin, Gilles Daviet, Joel Wretborn, John Edholm, Noh-Hoon Lee, Eston Schweickart, Xiao Zhai, Sean Flynn and Andrew Moffat",
+  "links": [
+   [
+    "/videos/loki-a-unified-multiphysics-simulation-framework-for-production",
+    "Paper and Supplemental Video"
+   ]
+  ],
+  "id": 15,
+  "slug": "2022-loki-a-unified-multiphysics-simulation-framework-for-production",
+  "files": [
+   {
+    "url": "https://www.wetafx.co.nz/assets/Uploads/PDFs/2022-Loki-A-Unified-Multiphysics-Simulation-Framework-for-Production.pdf",
+    "name": "2022-loki-a-unified-multiphysics-simulation-framework-for-production.pdf"
+   }
+  ],
+  "video": "ruEbRfJVVuI",
+  "page": "https://www.wetafx.co.nz/videos/loki-a-unified-multiphysics-simulation-framework-for-production"
+ },
+ {
+  "year": 2022,
+  "venue": "SIGGRAPH '22",
+  "title": "Guided Bubbles and Wet Foam for Realistic Whitewater Simulation",
+  "authors": "Joel Wretborn, Sean Flynn and Alexey Stomakhin",
+  "links": [
+   [
+    "/videos/guided-bubbles-and-wet-foam-for-realistic-whitewater-simulation",
+    "Paper and Supplemental Video"
+   ]
+  ],
+  "id": 16,
+  "slug": "2022-guided-bubbles-and-wet-foam-for-realistic-whitewater-simulation",
+  "files": [
+   {
+    "url": "https://www.wetafx.co.nz/assets/Uploads/PDFs/2022-Guided-Bubbles-and-Wet-Foam-for-Realistic-Whitewater-Simulation.pdf",
+    "name": "2022-guided-bubbles-and-wet-foam-for-realistic-whitewater-simulation.pdf"
+   }
+  ],
+  "video": "IuG2oBj6f40",
+  "page": "https://www.wetafx.co.nz/videos/guided-bubbles-and-wet-foam-for-realistic-whitewater-simulation"
+ },
+ {
+  "year": 2022,
+  "venue": "SIGGRAPH ASIA '22",
+  "title": "Animatomy: an Animator-centric, Anatomically Inspired System for 3D Facial Modeling, Animation and Transfer",
+  "authors": "Byungkuk Choi, Haekwang Eom, Benjamin Mouscadet, Stephen Cullingford, Kurt Ma, Stefanie Gassel, Suze Kim, Andrew Moffat, Millicent Maier, Marco Revelant, Joe Letteri and Karan Singh",
+  "links": [
+   [
+    "/videos/animatomy-an-animator-centric-anatomically-inspired-system-for-3d-facial-modeling-animation-and-transfer",
+    "Paper and Supplements"
+   ]
+  ],
+  "id": 17,
+  "slug": "2022-animatomy-an-animator-centric-anatomically-inspired-system-for-3d-faci",
+  "files": [
+   {
+    "url": "https://www.wetafx.co.nz/assets/Uploads/PDFs/animatomy.pdf",
+    "name": "2022-animatomy-an-animator-centric-anatomically-inspired-system-for-3d-faci.pdf"
+   },
+   {
+    "url": "https://www.wetafx.co.nz/assets/Uploads/PDFs/animatomy_supplement-1.pdf",
+    "name": "2022-animatomy-an-animator-centric-anatomically-inspired-system-for-3d-faci-2.pdf"
+   }
+  ],
+  "video": "WVbWZ8-ScKg",
+  "page": "https://www.wetafx.co.nz/videos/animatomy-an-animator-centric-anatomically-inspired-system-for-3d-facial-modeling-animation-and-transfer"
+ },
+ {
+  "year": 2021,
+  "venue": "SIGGRAPH '21",
+  "title": "Simulating Cloth Using Bilinear Elements",
+  "authors": "Eston Schweickart and Xiao Zhai",
+  "links": [
+   [
+    "/videos/simulating-cloth-using-bilinear-elements",
+    "Paper and Supplements"
+   ]
+  ],
+  "id": 18,
+  "slug": "2021-simulating-cloth-using-bilinear-elements",
+  "files": [
+   {
+    "url": "https://www.wetafx.co.nz/assets/Uploads/PDFs/simulatingClothBilinearElements.pdf",
+    "name": "2021-simulating-cloth-using-bilinear-elements.pdf"
+   },
+   {
+    "url": "https://www.wetafx.co.nz/assets/Uploads/PDFs/supp_doc.pdf",
+    "name": "2021-simulating-cloth-using-bilinear-elements-2.pdf"
+   }
+  ],
+  "video": "4eCNq8gOOMs",
+  "page": "https://www.wetafx.co.nz/videos/simulating-cloth-using-bilinear-elements"
+ },
+ {
+  "year": 2021,
+  "venue": "Raytracing Gems II (CHAPTER)",
+  "title": "Ray Tracing of Blobbies",
+  "authors": "Manuele Sabbadin and Marc Droske",
+  "links": [
+   [
+    "https://link.springer.com/chapter/10.1007/978-1-4842-7185-8_35",
+    "Download From Springer Nature"
+   ]
+  ],
+  "id": 19,
+  "slug": "2021-ray-tracing-of-blobbies",
+  "files": [],
+  "video": null,
+  "page": "https://link.springer.com/chapter/10.1007/978-1-4842-7185-8_35"
+ },
+ {
+  "year": 2020,
+  "venue": "ACM SIGGRAPH 2020 Courses",
+  "title": "ML/DL roundup",
+  "authors": "Andrew Glassner",
+  "links": [
+   [
+    "https://dl.acm.org/doi/abs/10.1145/3388769.3407509",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 20,
+  "slug": "2020-ml-dl-roundup",
+  "files": [],
+  "video": null,
+  "page": "https://dl.acm.org/doi/abs/10.1145/3388769.3407509"
+ },
+ {
+  "year": 2020,
+  "venue": "Acm Transactions Graph Tog",
+  "title": "Model Predictive Control with a Visuomotor System for Physics-based Character Animation",
+  "authors": "Haegwang Eom (Visual Media Lab, KAIST and Weta Digital), Daseong Han (Handong Global University), Joseph S Shin (Handong Global University and KAIST), Junyong Noh (Visual Media Lab, KAIST)",
+  "links": [
+   [
+    "https://dl.acm.org/doi/abs/10.1145/3360905",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 21,
+  "slug": "2020-model-predictive-control-with-a-visuomotor-system-for-physics-based-ch",
+  "files": [],
+  "video": null,
+  "page": "https://dl.acm.org/doi/abs/10.1145/3360905"
+ },
+ {
+  "year": 2020,
+  "venue": "Acm Transactions Graph Tog",
+  "title": "Simple and scalable frictional contacts for thin nodal objects",
+  "authors": "Gilles Daviet",
+  "links": [
+   [
+    "/videos/simple-and-scalable-frictional-contacts-for-thin-nodal-objects",
+    "Paper and Supplemental Video"
+   ]
+  ],
+  "id": 22,
+  "slug": "2020-simple-and-scalable-frictional-contacts-for-thin-nodal-objects",
+  "files": [
+   {
+    "url": "https://www.wetafx.co.nz/assets/Uploads/PDFs/hardContacts.pdf",
+    "name": "2020-simple-and-scalable-frictional-contacts-for-thin-nodal-objects.pdf"
+   }
+  ],
+  "video": "N351bhKTUOs",
+  "page": "https://www.wetafx.co.nz/videos/simple-and-scalable-frictional-contacts-for-thin-nodal-objects"
+ },
+ {
+  "year": 2020,
+  "venue": "Acm Transactions Graph Tog",
+  "title": "Wave curves: simulating lagrangian water waves on dynamically deforming surfaces",
+  "authors": "Tomáš Skřivan (IST Austria), Andreas Söderström (Sweden), John Johansson (Weta Digital), Christoph Sprenger (Weta Digital), Ken Museth (Weta Digital), Chris Wojtan (IST Austria)",
+  "links": [
+   [
+    "/videos/wave-curves-simulating-lagrangian-water-waves-on-dynamically-deforming-surfaces",
+    "Paper and Supplemental Video"
+   ]
+  ],
+  "id": 23,
+  "slug": "2020-wave-curves-simulating-lagrangian-water-waves-on-dynamically-deforming",
+  "files": [
+   {
+    "url": "https://www.wetafx.co.nz/assets/Uploads/PDFs/2020-Wave-Curves-Simulating-Lagrangian-water-waves-on-dynamically-deforming-surfaces.pdf",
+    "name": "2020-wave-curves-simulating-lagrangian-water-waves-on-dynamically-deforming.pdf"
+   }
+  ],
+  "video": "m6apF6MbqVc",
+  "page": "https://www.wetafx.co.nz/videos/wave-curves-simulating-lagrangian-water-waves-on-dynamically-deforming-surfaces"
+ },
+ {
+  "year": 2020,
+  "venue": "Rendering Courses 2020",
+  "title": "Advances in Monte Carlo Rendering: The Legacy of Jaroslav Křivánek",
+  "authors": "Alexander Keller (NVIDIA), Pascal Gautron (NVIDIA), Jiří Vorba (Weta Digital), Iliyan Georgiev (Autodesk), Martin Šik (Chaos Czech), Eugene d’Eon (NVIDIA), Pascal Grittmann (Saarland University), Petr Vévoda (Charles University Prague), and Ivo Kondapaneni (Charles University Prague)",
+  "links": [
+   [
+    "http://iliyan.com/publications/RenderingCourse2020/RenderingCourse2020_Abstract.pdf",
+    "PDF"
+   ]
+  ],
+  "id": 24,
+  "slug": "2020-advances-in-monte-carlo-rendering-the-legacy-of-jaroslav-k-iv-nek",
+  "files": [
+   {
+    "url": "http://iliyan.com/publications/RenderingCourse2020/RenderingCourse2020_Abstract.pdf",
+    "name": "2020-advances-in-monte-carlo-rendering-the-legacy-of-jaroslav-k-iv-nek.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2020,
+  "venue": "SIGGRAPH '20: ACM SIGGRAPH 2020 Talks",
+  "title": "Underwater bubbles and coupling",
+  "authors": "Alexey Stomakhin, Joel Wretborn, Kevin Blom, and Gilles Daviet.",
+  "links": [
+   [
+    "/videos/underwater-bubbles-and-coupling",
+    "Paper and Supplemental Video"
+   ]
+  ],
+  "id": 25,
+  "slug": "2020-underwater-bubbles-and-coupling",
+  "files": [
+   {
+    "url": "https://www.wetafx.co.nz/assets/Uploads/PDFs/2020-Underwater-Bubbles-and-Coupling.pdf",
+    "name": "2020-underwater-bubbles-and-coupling.pdf"
+   }
+  ],
+  "video": "1JabXP52Ses",
+  "page": "https://www.wetafx.co.nz/videos/underwater-bubbles-and-coupling"
+ },
+ {
+  "year": 2020,
+  "venue": "SIGGRAPH '20: ACM SIGGRAPH 2020 Talks",
+  "title": "Shape Targeting: A Versatile Active Elasticity Constitutive Model.",
+  "authors": "Gergely Klár (Weta Digital), Andrew Moffat (Weta Digital), Ken Museth (Weta Digital), and Eftychios Sifakis (Weta Digital, University of Wisconsin - Madison).",
+  "links": [
+   [
+    "https://dl.acm.org/doi/10.1145/3388767.3407379",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 26,
+  "slug": "2020-shape-targeting-a-versatile-active-elasticity-constitutive-model",
+  "files": [],
+  "video": null,
+  "page": "https://dl.acm.org/doi/10.1145/3388767.3407379"
+ },
+ {
+  "year": 2019,
+  "venue": "ACM SIGGRAPH 2019 Courses",
+  "title": "Path tracing in production: part 1: modern path tracing",
+  "authors": "Luca Fascione (Weta Digital), Johannes Hanika (Weta Digital), Daniel Heckenberg (Animal Logic), Christopher D Kulla (Sony Imageworks), Marc Droske (Weta Digital), Jorge Schwarzhaupt (Weta Digital)",
+  "links": [
+   [
+    "https://dl.acm.org/doi/abs/10.1145/3305366.3328079",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 27,
+  "slug": "2019-path-tracing-in-production-part-1-modern-path-tracing",
+  "files": [],
+  "video": null,
+  "page": "https://dl.acm.org/doi/abs/10.1145/3305366.3328079"
+ },
+ {
+  "year": 2019,
+  "venue": "SIGGRAPH Asia 2019 Technical Briefs",
+  "title": "Interactive editing of performance-based facial animation",
+  "authors": "Yeongho Seol, Michael Cozens",
+  "links": [
+   [
+    "https://dl.acm.org/doi/abs/10.1145/3355088.3365147",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 28,
+  "slug": "2019-interactive-editing-of-performance-based-facial-animation",
+  "files": [],
+  "video": null,
+  "page": "https://dl.acm.org/doi/abs/10.1145/3355088.3365147"
+ },
+ {
+  "year": 2019,
+  "venue": "ACM SIGGRAPH 2019 Courses",
+  "title": "Path guiding in production",
+  "authors": "Jiří Vorba (Weta Digital), Johannes Hanika (Weta Digital), Sebastian Herholz (University of Tübingen), Thomas Müller (NVIDIA), Jaroslav Krivanek (Charles University, Prague and Render Legion), Alexander Keller (NVIDIA)",
+  "links": [
+   [
+    "https://dl.acm.org/doi/abs/10.1145/3305366.3328091",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 29,
+  "slug": "2019-path-guiding-in-production",
+  "files": [],
+  "video": null,
+  "page": "https://dl.acm.org/doi/abs/10.1145/3305366.3328091"
+ },
+ {
+  "year": 2019,
+  "venue": "ACM SIGGRAPH 2019 Courses",
+  "title": "Path tracing in production: part 2: making movies",
+  "authors": "Wenzel Jakob (EPFL), Andrea Weidlich (Weta Digital), Andrew Beddini (Blue Sky Studios), Rob Pieké (MPC Film), Hanzhi Tang (Digital Domain), Luca Fascione (Weta Digital), Johannes Hanika (Weta Digital)",
+  "links": [
+   [
+    "https://dl.acm.org/doi/abs/10.1145/3305366.3328085",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 30,
+  "slug": "2019-path-tracing-in-production-part-2-making-movies",
+  "files": [],
+  "video": null,
+  "page": "https://dl.acm.org/doi/abs/10.1145/3305366.3328085"
+ },
+ {
+  "year": 2019,
+  "venue": "ACM SIGGRAPH 2019 Courses",
+  "title": "OpenVDB",
+  "authors": "Ken Museth (Weta Digital), Nick Avramoussis (DNEG), and Dan Bailey (ILM)",
+  "links": [
+   [
+    "https://dl.acm.org/doi/abs/10.1145/3305366.3328070",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 31,
+  "slug": "2019-openvdb",
+  "files": [],
+  "video": null,
+  "page": "https://dl.acm.org/doi/abs/10.1145/3305366.3328070"
+ },
+ {
+  "year": 2019,
+  "venue": "ACM Transactions on Graphics",
+  "title": "Using moments to represent bounded signals for spectral rendering",
+  "authors": "Christoph Peters (Karlsruhe Institute of Technology, Germany), Sebastian Merzbach (University of Bonn, Germany), Johannes Hanika (Karlsruhe Institute of Technology and Weta Digital, Germany), Carsten Dachsbacher (Karlsruhe Institute of Technology, Germany)",
+  "links": [
+   [
+    "https://dl.acm.org/doi/abs/10.1145/3306346.3322964",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 32,
+  "slug": "2019-using-moments-to-represent-bounded-signals-for-spectral-rendering",
+  "files": [],
+  "video": null,
+  "page": "https://dl.acm.org/doi/abs/10.1145/3306346.3322964"
+ },
+ {
+  "year": 2019,
+  "venue": "SIGGRAPH '19: ACM SIGGRAPH 2019 Talks",
+  "title": "A Practical Guide to Thin Film and Drips Simulation",
+  "authors": "Alexey Stomakhin, Andrew Moffat and Gary Boyle",
+  "links": [
+   [
+    "/videos/a-practical-guide-to-thin-film-and-drips-simulation",
+    "Paper and Supplemental Video"
+   ]
+  ],
+  "id": 33,
+  "slug": "2019-a-practical-guide-to-thin-film-and-drips-simulation",
+  "files": [
+   {
+    "url": "https://www.wetafx.co.nz/assets/Uploads/PDFs/siggraph2019_drips-v2.pdf",
+    "name": "2019-a-practical-guide-to-thin-film-and-drips-simulation.pdf"
+   }
+  ],
+  "video": "vTOpwGi6tm8",
+  "page": "https://www.wetafx.co.nz/videos/a-practical-guide-to-thin-film-and-drips-simulation"
+ },
+ {
+  "year": 2019,
+  "venue": "SIGGRAPH '19",
+  "title": "Avengers: Endgame, A New Approach For Combustion Simulations",
+  "authors": "Gerardo Aguilera and John Edholm",
+  "links": [
+   [
+    "/assets/Uploads/PDFs/2019-Avengers-Endgame-A-new-approach-for-combustion-simulations.pdf",
+    "Download PDF"
+   ]
+  ],
+  "id": 34,
+  "slug": "2019-avengers-endgame-a-new-approach-for-combustion-simulations",
+  "files": [
+   {
+    "url": "https://www.wetafx.co.nz/assets/Uploads/PDFs/2019-Avengers-Endgame-A-new-approach-for-combustion-simulations.pdf",
+    "name": "2019-avengers-endgame-a-new-approach-for-combustion-simulations.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2018,
+  "venue": "SIGGRAPH AND HPG",
+  "title": "Moment Transparency",
+  "authors": "Brian Sharpe",
+  "links": [
+   [
+    "https://briansharpe.files.wordpress.com/2018/07/moment-transparency-av.pdf",
+    "PDF"
+   ]
+  ],
+  "id": 35,
+  "slug": "2018-moment-transparency",
+  "files": [
+   {
+    "url": "https://briansharpe.files.wordpress.com/2018/07/moment-transparency-av.pdf",
+    "name": "2018-moment-transparency.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2018,
+  "venue": "ACM SIGGRAPH 2018 Courses",
+  "title": "Path tracing in production",
+  "authors": "Luca Fascione (Weta Digital), Johannes Hanika (Weta Digital), Rob Pieké (MPC), Ryusuke Villemin (Pixar Animation Studios), Christophe Hery (Pixar Animation Studios), Manuel Gamito (Framestore), Luke Emrose (Animal Logic), André Mazzone (Industrial Light & Magic)",
+  "links": [
+   [
+    "https://dl.acm.org/doi/abs/10.1145/3214834.3214864",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 36,
+  "slug": "2018-path-tracing-in-production",
+  "files": [],
+  "video": null,
+  "page": "https://dl.acm.org/doi/abs/10.1145/3214834.3214864"
+ },
+ {
+  "year": 2018,
+  "venue": "Acm Transactions Graph Tog",
+  "title": "Manuka: A Batch-Shading Architecture for Spectral Path Tracing in Movie Production",
+  "authors": "Luca Fascione, Johannes Hanika, Mark Leone, Marc Droske, Jorge Schwarzhaupt, Tomáš Davidovič, Andrea Weidlich, Johannes Meng",
+  "links": [
+   [
+    "https://dl.acm.org/doi/abs/10.1145/3182161",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 37,
+  "slug": "2018-manuka-a-batch-shading-architecture-for-spectral-path-tracing-in-movie",
+  "files": [],
+  "video": null,
+  "page": "https://dl.acm.org/doi/abs/10.1145/3182161"
+ },
+ {
+  "year": 2018,
+  "venue": "Proceedings of the 15th ACM SIGGRAPH European Conference on Visual Media Production",
+  "title": "Sequence alignment with the hilbert-schmidt independence criterion",
+  "authors": "Jordan Campbell (University of Otago), J P Lewis (Weta Digital), Yeongho Seol (Weta Digital)",
+  "links": [
+   [
+    "https://dl.acm.org/doi/abs/10.1145/3278471.3278475",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 38,
+  "slug": "2018-sequence-alignment-with-the-hilbert-schmidt-independence-criterion",
+  "files": [],
+  "video": null,
+  "page": "https://dl.acm.org/doi/abs/10.1145/3278471.3278475"
+ },
+ {
+  "year": 2018,
+  "venue": "Proceedings of the 8th Annual Digital Production Symposium",
+  "title": "A scheme for storing object ID manifests in openEXR images",
+  "authors": "Peter Hillman",
+  "links": [
+   [
+    "https://dl.acm.org/doi/abs/10.1145/3233085.3233086",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 39,
+  "slug": "2018-a-scheme-for-storing-object-id-manifests-in-openexr-images",
+  "files": [],
+  "video": null,
+  "page": "https://dl.acm.org/doi/abs/10.1145/3233085.3233086"
+ },
+ {
+  "year": 2018,
+  "venue": "ACM Transactions on Graphics",
+  "title": "An implicit frictional contact solver for adaptive cloth simulation",
+  "authors": "Jie Li (University of Minnesota), Gilles Daviet (Univ. Grenoble Alpes, Inria, France and Weta Digital, New Zealand), Rahul Narain (University of Minnesota and Indian Institute of Technology Delhi, India), Florence Bertails-Descoubes (Univ. Grenoble Alpes, Inria, France), Matthew Overby (University of Minnesota), George E Brown (University of Minnesota), Laurence Boissieux (Univ. Grenoble Alpes, Inria, France)",
+  "links": [
+   [
+    "https://dl.acm.org/doi/abs/10.1145/3197517.3201308",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 40,
+  "slug": "2018-an-implicit-frictional-contact-solver-for-adaptive-cloth-simulation",
+  "files": [],
+  "video": null,
+  "page": "https://dl.acm.org/doi/abs/10.1145/3197517.3201308"
+ },
+ {
+  "year": 2018,
+  "venue": "SIGGRAPH Asia 2018 Technical Briefs",
+  "title": "Optimal and interactive keyframe selection for motion capture",
+  "authors": "Richard Andrew Roberts (Victoria University of Wellington), J P Lewis (Victoria University of Wellington), Ken Anjyo (Victoria University of Wellington), Jaewoo Seo (Pinscreen), Yeongho Seol (Weta Digital)",
+  "links": [
+   [
+    "https://dl.acm.org/doi/abs/10.1145/3283254.3283256",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 41,
+  "slug": "2018-optimal-and-interactive-keyframe-selection-for-motion-capture",
+  "files": [],
+  "video": null,
+  "page": "https://dl.acm.org/doi/abs/10.1145/3283254.3283256"
+ },
+ {
+  "year": 2017,
+  "venue": "ACM SIGGRAPH 2017 Courses",
+  "title": "Path tracing in production - part 2: making movies",
+  "authors": "Luca Fascione (Weta Digital), Johannes Hanika (Weta Digital), Rob Pieké (MPC), Christophe Hery (Pixar Animation Studios), Ryusuke Villemin (Pixar Animation Studios), Thorsten Walther Schmidt (GmbH), Christopher D Kulla (Sony Pictures Imageworks), Daniel Heckenberg (Animal Logic), and André Mazzone, (Industrial Light & Magic)",
+  "links": [
+   [
+    "https://dl.acm.org/doi/abs/10.1145/3084873.3084906",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 42,
+  "slug": "2017-path-tracing-in-production-part-2-making-movies",
+  "files": [],
+  "video": null,
+  "page": "https://dl.acm.org/doi/abs/10.1145/3084873.3084906"
+ },
+ {
+  "year": 2017,
+  "venue": "ACM SIGGRAPH 2017 Courses",
+  "title": "Path tracing in production - part 1: production renderers",
+  "authors": "Luca Fascione (Weta digital), Johannes Hanika (Weta digital), M. Fajardo (Solid Angle), Per H Christensen (Pixar), Brent Burley (Walt Disney Animation Studios), Brian Green (DreamWorks)",
+  "links": [
+   [
+    "https://dl.acm.org/doi/abs/10.1145/3084873.3084904",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 43,
+  "slug": "2017-path-tracing-in-production-part-1-production-renderers",
+  "files": [],
+  "video": null,
+  "page": "https://dl.acm.org/doi/abs/10.1145/3084873.3084904"
+ },
+ {
+  "year": 2017,
+  "venue": "Computer Graphics Forum",
+  "title": "Sparse Rig Parameter Optimization for Character Animation",
+  "authors": "Jaewon Song (KAIST), Roger Blanco I Ribera (KAIST), Kyungmin Cho (KAIST), Mi You Seoul (Institute of the Art), J P Lewis (Victoria University), Byungkuk Choi (Weta Digital), Junyong Noh (KAIST).",
+  "links": [
+   [
+    "https://dl.acm.org/doi/abs/10.5555/3128975.3128985",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 44,
+  "slug": "2017-sparse-rig-parameter-optimization-for-character-animation",
+  "files": [],
+  "video": null,
+  "page": "https://dl.acm.org/doi/abs/10.5555/3128975.3128985"
+ },
+ {
+  "year": 2016,
+  "venue": "DIGIPRO",
+  "title": "CREATING AN ACTOR-SPECIFIC FACIAL RIG FROM PERFORMANCE CAPTURE",
+  "authors": "Yeongho Seol, Wan-Chun Ma, J.P. Lewis",
+  "links": [
+   [
+    "http://dl.acm.org/citation.cfm?id=2947693",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 45,
+  "slug": "2016-creating-an-actor-specific-facial-rig-from-performance-capture",
+  "files": [],
+  "video": null,
+  "page": "http://dl.acm.org/citation.cfm?id=2947693"
+ },
+ {
+  "year": 2016,
+  "venue": "SIGGRAPH",
+  "title": "SKETCH-BASED MOTION EDITING FOR ARTICULATED CHARACTERS",
+  "authors": "Byungkuk Choi, Roger Blanco i Ribera, J. P. Lewis, Yeongho Seol, Seokpyo Hong, Haegwang Eom, Sunjin Jung, Junyong Noh",
+  "links": [
+   [
+    "http://dl.acm.org/citation.cfm?id=2925970",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 46,
+  "slug": "2016-sketch-based-motion-editing-for-articulated-characters",
+  "files": [],
+  "video": null,
+  "page": "http://dl.acm.org/citation.cfm?id=2925970"
+ },
+ {
+  "year": 2016,
+  "venue": "DIGIPRO",
+  "title": "LARGE SCALE VFX PIPELINES",
+  "authors": "Andy Wright, Matt Chambers, Justin Israel, Nick Shore",
+  "links": [
+   [
+    "http://dl.acm.org/citation.cfm?id=2947689",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 47,
+  "slug": "2016-large-scale-vfx-pipelines",
+  "files": [],
+  "video": null,
+  "page": "http://dl.acm.org/citation.cfm?id=2947689"
+ },
+ {
+  "year": 2016,
+  "venue": "Proceedings of the 33rd International Conference on International Conference on Machine Learning",
+  "title": "Strongly-Typed Recurrent Neural Networks",
+  "authors": "David Balduzzi (Victoria University of Wellington) and Muhammad Ghifary (Weta Digital)",
+  "links": [
+   [
+    "http://proceedings.mlr.press/v48/balduzzi16.html",
+    "Available from the PLMR"
+   ]
+  ],
+  "id": 48,
+  "slug": "2016-strongly-typed-recurrent-neural-networks",
+  "files": [],
+  "video": null,
+  "page": "http://proceedings.mlr.press/v48/balduzzi16.html"
+ },
+ {
+  "year": 2016,
+  "venue": "Acm Transactions Graph Tog",
+  "title": "Adjoint-driven Russian roulette and splitting in light transport simulation",
+  "authors": "Jiří Vorba (Charles University in Prague, Weta Digital), Jaroslav Krivanek (Charles University in Prague)",
+  "links": [
+   [
+    "https://dl.acm.org/doi/abs/10.1145/2897824.2925912",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 49,
+  "slug": "2016-adjoint-driven-russian-roulette-and-splitting-in-light-transport-simul",
+  "files": [],
+  "video": null,
+  "page": "https://dl.acm.org/doi/abs/10.1145/2897824.2925912"
+ },
+ {
+  "year": 2015,
+  "venue": "SIGGRAPH 2015 course notes",
+  "title": "The path-tracing revolution in the movie industry",
+  "authors": "Alexander Keller (NVIDIA), Luca Fascione (Weta Digital), Marcos Fajardo (Solid Angle), Illiyan Georgiev (Solid Angle), Per Christensen (Pixar), Johannes Hanika (Weta Digital), Christian Eisenacher (Walt Disney Animation Studios), Greg Nichols (Walt Disney Animation Studios)",
+  "links": [
+   [
+    "https://dl.acm.org/citation.cfm?id=2792699",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 50,
+  "slug": "2015-the-path-tracing-revolution-in-the-movie-industry",
+  "files": [],
+  "video": null,
+  "page": "https://dl.acm.org/citation.cfm?id=2792699"
+ },
+ {
+  "year": 2015,
+  "venue": "EGSR",
+  "title": "MANIFOLD NEXT EVENT ESTIMATION",
+  "authors": "Johannes Hanika, Marc Droske, Luca Fascione",
+  "links": [
+   [
+    "https://jo.dreggn.org/home/2015_mnee_talk.pdf",
+    "PDF"
+   ]
+  ],
+  "id": 51,
+  "slug": "2015-manifold-next-event-estimation",
+  "files": [
+   {
+    "url": "https://jo.dreggn.org/home/2015_mnee_talk.pdf",
+    "name": "2015-manifold-next-event-estimation.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2014,
+  "venue": "SIGGRAPH",
+  "title": "Adaptive Nonlinearity for Collisions in Complex Rod Assemblies",
+  "authors": "Danny Kaufman (Adobe Systems Incorporated), Rasmus Tamstorf (Walt Disney Animation Studios), Breannan Smith (Columbia University), Jean-Marie Aubry (Weta Digital), Eitan Grinspun (Columbia University)",
+  "links": [
+   [
+    "http://dl.acm.org/citation.cfm?id=2601100",
+    "Available from the ACM DL"
+   ]
+  ],
+  "id": 52,
+  "slug": "2014-adaptive-nonlinearity-for-collisions-in-complex-rod-assemblies",
+  "files": [],
+  "video": null,
+  "page": "http://dl.acm.org/citation.cfm?id=2601100"
+ },
+ {
+  "year": 2014,
+  "venue": "MEIS",
+  "title": "Fast Implicit Simulation of Flexible Trees",
+  "authors": "Jean-Marie Aubry, Xian Xiao",
+  "links": [
+   [
+    "https://www.researchgate.net/publication/277323752_Fast_Implicit_Simulation_of_Flexible_Trees",
+    "Available From ResearchGate"
+   ]
+  ],
+  "id": 53,
+  "slug": "2014-fast-implicit-simulation-of-flexible-trees",
+  "files": [],
+  "video": null,
+  "page": "https://www.researchgate.net/publication/277323752_Fast_Implicit_Simulation_of_Flexible_Trees"
+ },
+ {
+  "year": 2014,
+  "venue": "EGSR",
+  "title": "Importance Sampling Microfacet-Based BSDF's using the distribution of Visible Normals",
+  "authors": "Eric Heitz (University of Grenoble), Eugene D'Eon (Weta Digital)",
+  "links": [
+   [
+    "https://hal.inria.fr/hal-00996995v1/document",
+    "PDF"
+   ]
+  ],
+  "id": 54,
+  "slug": "2014-importance-sampling-microfacet-based-bsdf-s-using-the-distribution-of",
+  "files": [
+   {
+    "url": "https://hal.inria.fr/hal-00996995v1/document",
+    "name": "2014-importance-sampling-microfacet-based-bsdf-s-using-the-distribution-of.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2014,
+  "venue": "SIGGRAPH",
+  "title": "INTERACTIVE MANIPULATION OF LARGE SCALE CROWD ANIMATION",
+  "authors": "Jongmin Kim (Seoul National University), Yeongho Seol (Weta Digital), Taesoo Kwon (Hangyang University), Jehee Lee (Seoul National University)",
+  "links": [
+   [
+    "http://mrl.snu.ac.kr/research/ProjectCrowdEditing/crowd_editing_preprint.pdf",
+    "PDF"
+   ]
+  ],
+  "id": 55,
+  "slug": "2014-interactive-manipulation-of-large-scale-crowd-animation",
+  "files": [
+   {
+    "url": "http://mrl.snu.ac.kr/research/ProjectCrowdEditing/crowd_editing_preprint.pdf",
+    "name": "2014-interactive-manipulation-of-large-scale-crowd-animation.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2014,
+  "venue": "EGSR",
+  "title": "HERO WAVELENGTH SPECTRAL SAMPLING",
+  "authors": "A. Wilkie, S. Nawaz, M. Droske, A. Weidlich, J. Hanika",
+  "links": [
+   [
+    "https://dl.acm.org/citation.cfm?id=2855555",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 56,
+  "slug": "2014-hero-wavelength-spectral-sampling",
+  "files": [],
+  "video": null,
+  "page": "https://dl.acm.org/citation.cfm?id=2855555"
+ },
+ {
+  "year": 2014,
+  "venue": "DIGIPRO",
+  "title": "CAN WE SOLVE THE PIPELINE PROBLEM?",
+  "authors": "Cristian S. Calude (University of Auckland), Alasdair Coull (Weta Digital), J. P. Lewis (Weta Digital)",
+  "links": [
+   [
+    "https://researchspace.auckland.ac.nz/bitstream/handle/2292/23903/471Cris.pdf?sequence=1",
+    "PDF"
+   ]
+  ],
+  "id": 57,
+  "slug": "2014-can-we-solve-the-pipeline-problem",
+  "files": [
+   {
+    "url": "https://researchspace.auckland.ac.nz/bitstream/handle/2292/23903/471Cris.pdf?sequence=1",
+    "name": "2014-can-we-solve-the-pipeline-problem.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2014,
+  "venue": "PACIFIC GRAPHICS 2014",
+  "title": "SKY BROWSER: SEARCH FOR HDR SKY MAPS",
+  "authors": "A. Chalmers (Victoria University of Wellington), J.P. Lewis (Weta Digital), P. Hillman (Weta Digital), C. Tait (Weta Digital), Taehyun Rhee (Victoria University of Wellington)",
+  "links": [
+   [
+    "http://computergraphics.ac.nz/assets/research/SkyBrowser.pdf",
+    "PDF"
+   ]
+  ],
+  "id": 58,
+  "slug": "2014-sky-browser-search-for-hdr-sky-maps",
+  "files": [
+   {
+    "url": "http://computergraphics.ac.nz/assets/research/SkyBrowser.pdf",
+    "name": "2014-sky-browser-search-for-hdr-sky-maps.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2014,
+  "venue": "SIGGRAPH 2014 TALKS",
+  "title": "A FIBER SCATTERING MODEL WITH NON-SEPARABLE LOBES",
+  "authors": "Eugene d'Eon (Weta Digital), Steve Marschner (Cornell), Johannes Hanika (Weta Digital)",
+  "links": [
+   [
+    "http://www.eugenedeon.com/wp-content/uploads/2015/03/nonsephair2014.pdf",
+    "PDF"
+   ]
+  ],
+  "id": 59,
+  "slug": "2014-a-fiber-scattering-model-with-non-separable-lobes",
+  "files": [
+   {
+    "url": "http://www.eugenedeon.com/wp-content/uploads/2015/03/nonsephair2014.pdf",
+    "name": "2014-a-fiber-scattering-model-with-non-separable-lobes.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2014,
+  "venue": "ACM SIGGRAPH 2014 Courses",
+  "title": "Skinning: real-time shape deformation (full text not available)",
+  "authors": "Alec Jacobson (ETH Zurich), Zhigang Deng (University of Houston), Ladislav Kavan (University of Pennsylvania), J. P. Lewis (Victoria University and Weta Digital)",
+  "links": [
+   [
+    "https://dl.acm.org/doi/abs/10.1145/2614028.2615427",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 60,
+  "slug": "2014-skinning-real-time-shape-deformation-full-text-not-available",
+  "files": [],
+  "video": null,
+  "page": "https://dl.acm.org/doi/abs/10.1145/2614028.2615427"
+ },
+ {
+  "year": 2014,
+  "venue": "ACM Transactions on Graphics",
+  "title": "A comprehensive framework for rendering layered materials",
+  "authors": "Wenzel Jakob (ETH Zürich), Eugene d'Eon (Weta Digital), Otto Jakob (Atelier Otto Jakob), and Steve Marschner (Cornell University)",
+  "links": [
+   [
+    "https://dl.acm.org/doi/abs/10.1145/2601097.2601139",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 61,
+  "slug": "2014-a-comprehensive-framework-for-rendering-layered-materials",
+  "files": [],
+  "video": null,
+  "page": "https://dl.acm.org/doi/abs/10.1145/2601097.2601139"
+ },
+ {
+  "year": 2013,
+  "venue": "EGSR",
+  "title": "IMPORTANCE SAMPLING FOR PHYSICALLY-BASED HAIR FIBER MODELS",
+  "authors": "Eugene d'Eon (Weta Digital), Steve Marschner (Cornell University), Johannes Hanika (Weta Digital)",
+  "links": [
+   [
+    "https://cg.ivd.kit.edu/publications/pubhanika/2013_hairbrief.pdf",
+    "PDF"
+   ]
+  ],
+  "id": 62,
+  "slug": "2013-importance-sampling-for-physically-based-hair-fiber-models",
+  "files": [
+   {
+    "url": "https://cg.ivd.kit.edu/publications/pubhanika/2013_hairbrief.pdf",
+    "name": "2013-importance-sampling-for-physically-based-hair-fiber-models.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2013,
+  "venue": "ACM SIGGRAPH 2013 Courses",
+  "title": "Efficient real-time shadows",
+  "authors": "Elmar Eisemann (Delft University of Technology), Ulf Assarsson (Chalmers University of Technology), Michael Schwarz (Weta Digital), Michal Valient (Guerrilla Games), Michael Wimmer (Technische Universität Wien)",
+  "links": [
+   [
+    "https://dl.acm.org/doi/abs/10.1145/2504435.2504453",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 63,
+  "slug": "2013-efficient-real-time-shadows",
+  "files": [],
+  "video": null,
+  "page": "https://dl.acm.org/doi/abs/10.1145/2504435.2504453"
+ },
+ {
+  "year": 2013,
+  "venue": "Proceedings of the 27th USENIX Conference on Large Installation System Administration",
+  "title": "Fixing On-call, or How to Sleep Through the Night",
+  "authors": "Matt Provost",
+  "links": [
+   [
+    "https://www.usenix.org/system/files/conference/lisa13/lisa13-provost.pdf",
+    "PDF"
+   ]
+  ],
+  "id": 64,
+  "slug": "2013-fixing-on-call-or-how-to-sleep-through-the-night",
+  "files": [
+   {
+    "url": "https://www.usenix.org/system/files/conference/lisa13/lisa13-provost.pdf",
+    "name": "2013-fixing-on-call-or-how-to-sleep-through-the-night.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2012,
+  "venue": "Computer Animation and Virtual Worlds",
+  "title": "A Blendshape Model that Incorporates Physical Interaction",
+  "authors": "Wan-Chun Ma (Weta Digital), Yi-Hua Wang (National Taiwan University), Graham Fyffe (University of Southern California), Jernej Barbic (University of Southern California), Bing-Yu Chen (National Taiwan University), Paul Debevec (University of Southern California)",
+  "links": [
+   [
+    "http://ict.usc.edu/pubs/A%20blendshape%20model%20that%20incorporates%20physical%20interaction.pdf",
+    "PDF"
+   ]
+  ],
+  "id": 65,
+  "slug": "2012-a-blendshape-model-that-incorporates-physical-interaction",
+  "files": [
+   {
+    "url": "http://ict.usc.edu/pubs/A%20blendshape%20model%20that%20incorporates%20physical%20interaction.pdf",
+    "name": "2012-a-blendshape-model-that-incorporates-physical-interaction.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2012,
+  "venue": "DigiPro",
+  "title": "Camera Space Volumetric Shadows",
+  "authors": "Johannes Hanika, Peter Hillman, Martin Hill, Luca Fascione",
+  "links": [
+   [
+    "https://jo.dreggn.org/home/2012_camera_space.pdf",
+    "PDF"
+   ]
+  ],
+  "id": 66,
+  "slug": "2012-camera-space-volumetric-shadows",
+  "files": [
+   {
+    "url": "https://jo.dreggn.org/home/2012_camera_space.pdf",
+    "name": "2012-camera-space-volumetric-shadows.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2012,
+  "venue": "JOURNAL OF SCIENTIFIC COMPUTING",
+  "title": "OUT-OF-CORE COMPUTATIONS OF HIGH-RESOLUTION LEVEL SETS BY MEANS OF CODE TRANSFORMATION",
+  "authors": "Brian Christensen (Aarhus University), Michael Nielsen (Weta Digital), Ken Museth (DreamWorks Animation)",
+  "links": [
+   [
+    "https://dl.acm.org/citation.cfm?id=2124653",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 67,
+  "slug": "2012-out-of-core-computations-of-high-resolution-level-sets-by-means-of-cod",
+  "files": [],
+  "video": null,
+  "page": "https://dl.acm.org/citation.cfm?id=2124653"
+ },
+ {
+  "year": 2012,
+  "venue": "ACM DIGITAL PRODUCTION SYMPOSIUM",
+  "title": "A FACIAL COMPOSITE EDITOR FOR BLENDSHAPE CHARACTERS",
+  "authors": "Wan-Chun Ma, Marco Barbati, J.P. Lewis",
+  "links": [
+   [
+    "https://dl.acm.org/citation.cfm?id=2370923",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 68,
+  "slug": "2012-a-facial-composite-editor-for-blendshape-characters",
+  "files": [],
+  "video": null,
+  "page": "https://dl.acm.org/citation.cfm?id=2370923"
+ },
+ {
+  "year": 2012,
+  "venue": "ACM TRANSACTIONS ON GRAPHICS",
+  "title": "SYNTHESIZING WAVES FROM ANIMATED HEIGHT FIELDS",
+  "authors": "Michael Nielsen (Weta Digital), Andreas Söderström (Weta Digital), Robert Bridson (University of British Columbia)",
+  "links": [
+   [
+    "http://cs.au.dk/~bang/publications/NielsenSoderstromBridsonTOG2012.pdf",
+    "PDF"
+   ]
+  ],
+  "id": 69,
+  "slug": "2012-synthesizing-waves-from-animated-height-fields",
+  "files": [
+   {
+    "url": "http://cs.au.dk/~bang/publications/NielsenSoderstromBridsonTOG2012.pdf",
+    "name": "2012-synthesizing-waves-from-animated-height-fields.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2012,
+  "venue": "COMPUTER GRAPHICS FORUM / EGSR",
+  "title": "POLYNOMIAL OPTICS: A CONSTRUCTION KIT FOR EFFICIENT RAY-TRACING OF LENS SYSTEMS",
+  "authors": "Matthias B. Hullin (University of British Columbia), Johannes Hanika (Weta Digital), Wolfgang Heidrich (University of British Columbia)",
+  "links": [
+   [
+    "http://www.cs.ubc.ca/labs/imager/tr/2012/PolynomialOptics/files/PolynomialOptics-Hullin2012.pdf",
+    "PDF"
+   ]
+  ],
+  "id": 70,
+  "slug": "2012-polynomial-optics-a-construction-kit-for-efficient-ray-tracing-of-lens",
+  "files": [
+   {
+    "url": "http://www.cs.ubc.ca/labs/imager/tr/2012/PolynomialOptics/files/PolynomialOptics-Hullin2012.pdf",
+    "name": "2012-polynomial-optics-a-construction-kit-for-efficient-ray-tracing-of-lens.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2012,
+  "venue": "ACM TRANSACTIONS ON GRAPHICS",
+  "title": "SPACETIME EXPRESSION CLONING FOR BLENDSHAPES",
+  "authors": "Yeongho Seol (Weta Digital), J.P. Lewis (Weta Digital), Jaewoo Seo (KAIST), Byungkuk Choi (KAIST), Ken Anjyo (OLM Digital), Junyong Noh (KAIST)",
+  "links": [
+   [
+    "https://pdfs.semanticscholar.org/d249/4822c4959695f3c2affeceb572ce3b21ea87.pdf",
+    "PDF"
+   ]
+  ],
+  "id": 71,
+  "slug": "2012-spacetime-expression-cloning-for-blendshapes",
+  "files": [
+   {
+    "url": "https://pdfs.semanticscholar.org/d249/4822c4959695f3c2affeceb572ce3b21ea87.pdf",
+    "name": "2012-spacetime-expression-cloning-for-blendshapes.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2012,
+  "venue": "APPLIED MATHEMATICS AND COMPUTATION",
+  "title": "IS THERE A UNIVERSAL IMAGE GENERATOR?",
+  "authors": "Cris Calude (University of Auckland), J.P. Lewis (Weta Digital)",
+  "links": [
+   [
+    "https://www.cs.auckland.ac.nz/research/groups/CDMTCS/researchreports/344cris.pdf",
+    "PDF"
+   ]
+  ],
+  "id": 72,
+  "slug": "2012-is-there-a-universal-image-generator",
+  "files": [
+   {
+    "url": "https://www.cs.auckland.ac.nz/research/groups/CDMTCS/researchreports/344cris.pdf",
+    "name": "2012-is-there-a-universal-image-generator.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2012,
+  "venue": "Computer Graphics Forum",
+  "title": "Real-Time Disparity Map-Based Pictorial Depth Cue Enhancement",
+  "authors": "Christoph Rossing (Daimler AG, Ulm, Germany), Johannes Hanika (Weta Digital), and Hendrik P A Lensch (Tübingen University, Germany)",
+  "links": [
+   [
+    "https://dl.acm.org/doi/abs/10.1111/j.1467-8659.2012.03006.x",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 73,
+  "slug": "2012-real-time-disparity-map-based-pictorial-depth-cue-enhancement",
+  "files": [],
+  "video": null,
+  "page": "https://dl.acm.org/doi/abs/10.1111/j.1467-8659.2012.03006.x"
+ },
+ {
+  "year": 2011,
+  "venue": "EGSR",
+  "title": "AN ENERGY-CONSERVING HAIR REFLECTANCE MODEL",
+  "authors": "Eugene D'Eon, Guillaume Francois, Martin Hill, Joe Letteri, Jean-Marie Aubry",
+  "links": [
+   [
+    "http://www.eugenedeon.com/wp-content/uploads/2014/04/egsrhair.pdf",
+    "PDF"
+   ]
+  ],
+  "id": 74,
+  "slug": "2011-an-energy-conserving-hair-reflectance-model",
+  "files": [
+   {
+    "url": "http://www.eugenedeon.com/wp-content/uploads/2014/04/egsrhair.pdf",
+    "name": "2011-an-energy-conserving-hair-reflectance-model.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2011,
+  "venue": "SIGGRAPH ASIA",
+  "title": "COMPRESSION AND DIRECT MANIPULATION OF COMPLEX BLENDSHAPE MODELS",
+  "authors": "Jaewoo Seo (KAIST), Geoffrey Irving (Weta Digital), J.P. Lewis (Weta Digital), and Junyong Noh (KAIST)",
+  "links": [
+   [
+    "https://naml.us/paper/seo2011_compression.pdf",
+    "PDF"
+   ]
+  ],
+  "id": 75,
+  "slug": "2011-compression-and-direct-manipulation-of-complex-blendshape-models",
+  "files": [
+   {
+    "url": "https://naml.us/paper/seo2011_compression.pdf",
+    "name": "2011-compression-and-direct-manipulation-of-complex-blendshape-models.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2011,
+  "venue": "SIGGRAPH ASIA",
+  "title": "ARTIST FRIENDLY FACIAL ANIMATION RETARGETING",
+  "authors": "Yeongho Seol (KAIST), Jaewoo Seo (KAIST), Paul Hyunjin Kim (KAIST), J.P. Lewis (Weta Digital), Junyong Noh (KAIST)",
+  "links": [
+   [
+    "https://dl.acm.org/citation.cfm?id=2024196&dl=ACM&coll=DL",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 76,
+  "slug": "2011-artist-friendly-facial-animation-retargeting",
+  "files": [],
+  "video": null,
+  "page": "https://dl.acm.org/citation.cfm?id=2024196&dl=ACM&coll=DL"
+ },
+ {
+  "year": 2011,
+  "venue": "ACM TRANSACTIONS ON GRAPHICS PROCEEDINGS OF SIGGRAPH",
+  "title": "GUIDE SHAPES FOR HIGH RESOLUTION NATURALISTIC LIQUID SIMULATION",
+  "authors": "Michael Nielsen (Weta Digital), Robert Bridson (University of British Columbia)",
+  "links": [
+   [
+    "https://www.cs.ubc.ca/~rbridson/docs/nielsen-siggraph2011-guidedfluid.pdf",
+    "PDF"
+   ]
+  ],
+  "id": 77,
+  "slug": "2011-guide-shapes-for-high-resolution-naturalistic-liquid-simulation",
+  "files": [
+   {
+    "url": "https://www.cs.ubc.ca/~rbridson/docs/nielsen-siggraph2011-guidedfluid.pdf",
+    "name": "2011-guide-shapes-for-high-resolution-naturalistic-liquid-simulation.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2011,
+  "venue": "ACM TRANSACTIONS ON GRAPHICS PROCEEDINGS OF SIGGRAPH",
+  "title": "A QUANTIZED-DIFFUSION MODEL FOR RENDERING TRANSLUCENT MATERIALS",
+  "authors": "Eugene d'Eon, Geoffrey Irving",
+  "links": [
+   [
+    "https://www.researchgate.net/profile/Eugene-Deon/publication/220184343_A_Quantized-Diffusion_Model_for_Rendering_Translucent_Materials/links/55fe223208aeafc8ac725f7c/A-Quantized-Diffusion-Model-for-Rendering-Translucent-Materials.pdf",
+    "PDF"
+   ]
+  ],
+  "id": 78,
+  "slug": "2011-a-quantized-diffusion-model-for-rendering-translucent-materials",
+  "files": [
+   {
+    "url": "https://www.researchgate.net/profile/Eugene-Deon/publication/220184343_A_Quantized-Diffusion_Model_for_Rendering_Translucent_Materials/links/55fe223208aeafc8ac725f7c/A-Quantized-Diffusion-Model-for-Rendering-Translucent-Materials.pdf",
+    "name": "2011-a-quantized-diffusion-model-for-rendering-translucent-materials.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2011,
+  "venue": "CGI",
+  "title": "EDGE-AWARE INPAINTING USING ORIENTED (BI)HARMONIC INTERPOLATION",
+  "authors": "J.P. Lewis, Sebastian Sylwan",
+  "links": [],
+  "id": 79,
+  "slug": "2011-edge-aware-inpainting-using-oriented-bi-harmonic-interpolation",
+  "files": [],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2011,
+  "venue": "JMI VOLUME 3",
+  "title": "RBF INTERPOLATION AND GAUSSIAN PROCESS REGRESSION THROUGH AN RKHS FORMULATION",
+  "authors": "Ken (OLM Digital), John Lewis (Weta Digital)",
+  "links": [
+   [
+    "http://www.academia.edu/8069382/RBF_interpolation_and_Gaussian_process_regression_through_an_RKHS_formulation",
+    "PDF"
+   ]
+  ],
+  "id": 80,
+  "slug": "2011-rbf-interpolation-and-gaussian-process-regression-through-an-rkhs-form",
+  "files": [],
+  "video": null,
+  "page": "http://www.academia.edu/8069382/RBF_interpolation_and_Gaussian_process_regression_through_an_RKHS_formulation"
+ },
+ {
+  "year": 2011,
+  "venue": "INTERNATIONAL JOURNAL OF COMPUTER VISION",
+  "title": "A DATABASE AND EVALUATION METHODOLOGY FOR OPTICAL FLOW",
+  "authors": "Simon Baker, Daniel Scharstein, J.P. Lewis, Stefan Roth, Michael J. Black, Richard Szeliski",
+  "links": [
+   [
+    "http://dl.acm.org/citation.cfm?id=1960983",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 81,
+  "slug": "2011-a-database-and-evaluation-methodology-for-optical-flow",
+  "files": [],
+  "video": null,
+  "page": "http://dl.acm.org/citation.cfm?id=1960983"
+ },
+ {
+  "year": 2011,
+  "venue": "IEEE TRANS. VISUALISATION AND COMPUTER GRAPHICS",
+  "title": "SCAN-BASED VOLUME ANIMATION DRIVEN BY LOCALLY ADAPTIVE ARTICULATED REGISTRATIONS",
+  "authors": "Taehyun Rhee, J. P. Lewis, Ulrich Neumann, Krishna Nayak",
+  "links": [
+   [
+    "http://dl.acm.org/citation.cfm?id=1936509",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 82,
+  "slug": "2011-scan-based-volume-animation-driven-by-locally-adaptive-articulated-reg",
+  "files": [],
+  "video": null,
+  "page": "http://dl.acm.org/citation.cfm?id=1936509"
+ },
+ {
+  "year": 2011,
+  "venue": "Proceedings of the ACM SIGGRAPH Symposium on High Performance Graphics",
+  "title": "MSBVH: an efficient acceleration data structure for ray traced motion blur",
+  "authors": "Leonhard Grunschloss (NVIDIA/Weta Digital), Martin Stich (NVIDIA), Sehera Nawaz (NVIDIA/Weta Digital), and Alexander Keller (NVIDIA)",
+  "links": [
+   [
+    "https://dl.acm.org/doi/abs/10.1145/2018323.2018334",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 83,
+  "slug": "2011-msbvh-an-efficient-acceleration-data-structure-for-ray-traced-motion-b",
+  "files": [],
+  "video": null,
+  "page": "https://dl.acm.org/doi/abs/10.1145/2018323.2018334"
+ },
+ {
+  "year": 2011,
+  "venue": "The Visual Computer",
+  "title": "Weighted pose space editing for facial animation",
+  "authors": "Yeongho Seol (KAIST, Daejeon, Korea), Jaewoo Seo (KAIST, Daejeon, Korea), Paul Hyunjin Kim (KAIST, Daejeon, Korea), J. P. Lewis (Weta Digital and Victoria University of Wellington), and Junyong Noh (KAIST, Daejeon, Korea)",
+  "links": [
+   [
+    "https://dl.acm.org/doi/abs/10.1007/s00371-011-0641-4",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 84,
+  "slug": "2011-weighted-pose-space-editing-for-facial-animation",
+  "files": [],
+  "video": null,
+  "page": "https://dl.acm.org/doi/abs/10.1007/s00371-011-0641-4"
+ },
+ {
+  "year": 2010,
+  "venue": "IEEE Computer Society Conference on Computer Visio",
+  "title": "Multilinear Pose and Body Shape Estimation of Dressed Subjects from Image Sets",
+  "authors": "Nils Hasler (Weta Digital), H. Ackermann (Leibniz University Hannover), B. Rosenhahn (Leibniz University Hannover), T. Thormählen (Max-Planck-Institut Informatik), H.-P. Seidel (Max-Planck-Institut Informatik)",
+  "links": [
+   [
+    "http://www.informatik.uni-marburg.de/~thormae/paper/CVPR10_factorization.pdf",
+    "PDF"
+   ]
+  ],
+  "id": 85,
+  "slug": "2010-multilinear-pose-and-body-shape-estimation-of-dressed-subjects-from-im",
+  "files": [
+   {
+    "url": "http://www.informatik.uni-marburg.de/~thormae/paper/CVPR10_factorization.pdf",
+    "name": "2010-multilinear-pose-and-body-shape-estimation-of-dressed-subjects-from-im.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2010,
+  "venue": "SIGGRAPH",
+  "title": "PANTARAY: FAST RAY-TRACED OCCLUSION CACHING OF MASSIVE SCENES",
+  "authors": "Jacopo Pantaleoni, Luca Fascione, Martin Hill, Timo Aila",
+  "links": [
+   [
+    "https://wwwcg.in.tum.de/fileadmin/user_upload/Lehrstuehle/Lehrstuhl_XV/Teaching/SS13/BaMaSeminar/Eckert_Slides.pdf",
+    "PDF"
+   ]
+  ],
+  "id": 86,
+  "slug": "2010-pantaray-fast-ray-traced-occlusion-caching-of-massive-scenes",
+  "files": [
+   {
+    "url": "https://wwwcg.in.tum.de/fileadmin/user_upload/Lehrstuehle/Lehrstuhl_XV/Teaching/SS13/BaMaSeminar/Eckert_Slides.pdf",
+    "name": "2010-pantaray-fast-ray-traced-occlusion-caching-of-massive-scenes.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2010,
+  "venue": "ACM TRANSACTIONS ON GRAPHICS VOLUME 29 ISSUE 2",
+  "title": "GRADIENTSHOP: A GRADIENT-DOMAIN OPTIMIZATION FRAMEWORK FOR IMAGE AND VIDEO FILTERING",
+  "authors": "Pravin Bhat (Weta Digital), C. Lawrence-Zitnick (Microsoft Research), Michael Cohen (Microsoft Research), Brian Curless (University of Washington)",
+  "links": [
+   [
+    "http://grail.cs.washington.edu/projects/gradientshop/demos/gs_paper_TOG_2009.pdf",
+    "PDF"
+   ]
+  ],
+  "id": 87,
+  "slug": "2010-gradientshop-a-gradient-domain-optimization-framework-for-image-and-vi",
+  "files": [
+   {
+    "url": "http://grail.cs.washington.edu/projects/gradientshop/demos/gs_paper_TOG_2009.pdf",
+    "name": "2010-gradientshop-a-gradient-domain-optimization-framework-for-image-and-vi.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2010,
+  "venue": "IEEE INTERNATIONAL CONFERENCE ON IMAGE PROCESSING",
+  "title": "ISSUES IN ADAPTING RESEARCH ALGORITHMS TO STEREOSCOPIC VISUAL EFFECTS",
+  "authors": "Peter Hillman, J. P. Lewis, Sebastian Sylwan, Erik Winquist",
+  "links": [
+   [
+    "http://ieeexplore.ieee.org/document/5653542/",
+    "Available From IEEE Xplore DL"
+   ]
+  ],
+  "id": 88,
+  "slug": "2010-issues-in-adapting-research-algorithms-to-stereoscopic-visual-effects",
+  "files": [],
+  "video": null,
+  "page": "http://ieeexplore.ieee.org/document/5653542/"
+ },
+ {
+  "year": 2010,
+  "venue": "ACM SIGGRAPH / EUROGRAPHICS SYMPOSIUM ON COMPUTER ANIMATION",
+  "title": "A PARALLEL MULTIGRID POISSON SOLVER FOR FLUIDS SIMULATION ON LARGE GRIDS",
+  "authors": "A. McAdams (UCLA), E. Sifakis (Weta Digital), J. Teran (Walt Disney Animation Studios)",
+  "links": [
+   [
+    "https://www.math.ucla.edu/~jteran/papers/MST10.pdf",
+    "PDF"
+   ]
+  ],
+  "id": 89,
+  "slug": "2010-a-parallel-multigrid-poisson-solver-for-fluids-simulation-on-large-gri",
+  "files": [
+   {
+    "url": "https://www.math.ucla.edu/~jteran/papers/MST10.pdf",
+    "name": "2010-a-parallel-multigrid-poisson-solver-for-fluids-simulation-on-large-gri.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2010,
+  "venue": "EUROGRAPHICS",
+  "title": "STATE OF THE ART IN PROCEDURAL NOISE FUNCTIONS",
+  "authors": "Ares Lagae (Katholieke Universiteit Leuven), Sylvain Lefebvre (REVES/INRIA Sophia-Antipolis), Rob Cook (Pixar), Tony DeRose (Pixar), George Drettakis (REVES/INRIA Sophia-Antipolis), D.S. Ebert (Purdue University), J.P. Lewis (Weta Digital), Ken Perlin (New York University), Matthias Zwicker (University of Bern)",
+  "links": [
+   [
+    "https://www-sop.inria.fr/reves/Basilic/2010/LLCDDELPZ10/LLCDDELPZ10STARPNF.pdf",
+    "PDF"
+   ]
+  ],
+  "id": 90,
+  "slug": "2010-state-of-the-art-in-procedural-noise-functions",
+  "files": [
+   {
+    "url": "https://www-sop.inria.fr/reves/Basilic/2010/LLCDDELPZ10/LLCDDELPZ10STARPNF.pdf",
+    "name": "2010-state-of-the-art-in-procedural-noise-functions.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2010,
+  "venue": "IEEE COMPUTER GRAPHICS & APPLICATIONS, SPECIAL ISS",
+  "title": "DIRECT MANIPULATION BLENDSHAPES",
+  "authors": "J. P. Lewis (Weta Digital), Ken Anjyo (OLM Digital)",
+  "links": [
+   [
+    "http://scribblethink.org/Work/DirectManipBlendshapes/DMBpreprint.pdf",
+    "PDF"
+   ]
+  ],
+  "id": 91,
+  "slug": "2010-direct-manipulation-blendshapes",
+  "files": [
+   {
+    "url": "http://scribblethink.org/Work/DirectManipBlendshapes/DMBpreprint.pdf",
+    "name": "2010-direct-manipulation-blendshapes.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2010,
+  "venue": "SIGGRAPH ASIA",
+  "title": "STABLE AND EFFICIENT DIFFERENTIAL IK",
+  "authors": "J.P. Lewis, Nebojsa Dragosavac",
+  "links": [
+   [
+    "http://dl.acm.org/citation.cfm?id=1899979",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 92,
+  "slug": "2010-stable-and-efficient-differential-ik",
+  "files": [],
+  "video": null,
+  "page": "http://dl.acm.org/citation.cfm?id=1899979"
+ },
+ {
+  "year": 2010,
+  "venue": "EUROGRAPHICS",
+  "title": "IMPROVED VARIATIONAL GUIDING OF SMOKE ANIMATIONS",
+  "authors": "Michael Nielsen",
+  "links": [
+   [
+    "http://ken.museth.org/Publications_files/Nielsen-etal_SCA2009.pdf",
+    "PDF"
+   ]
+  ],
+  "id": 93,
+  "slug": "2010-improved-variational-guiding-of-smoke-animations",
+  "files": [
+   {
+    "url": "http://ken.museth.org/Publications_files/Nielsen-etal_SCA2009.pdf",
+    "name": "2010-improved-variational-guiding-of-smoke-animations.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2010,
+  "venue": "ACCV",
+  "title": "THE APPLICATION OF VISION ALGORITHMS TO VISUAL EFFECTS PRODUCTION",
+  "authors": "Sebastian Sylwan",
+  "links": [
+   [
+    "http://dl.acm.org/citation.cfm?id=1964340",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 94,
+  "slug": "2010-the-application-of-vision-algorithms-to-visual-effects-production",
+  "files": [],
+  "video": null,
+  "page": "http://dl.acm.org/citation.cfm?id=1964340"
+ },
+ {
+  "year": 2010,
+  "venue": "SCIENCE 330",
+  "title": "COMPUTATIONAL PHYSICS IN FILM",
+  "authors": "R. Bridson, C. Batty",
+  "links": [
+   [
+    "http://science.sciencemag.org/content/330/6012/1756.full?rss%3D1",
+    "Available From the AAAS"
+   ]
+  ],
+  "id": 95,
+  "slug": "2010-computational-physics-in-film",
+  "files": [],
+  "video": null,
+  "page": "http://science.sciencemag.org/content/330/6012/1756.full?rss%3D1"
+ },
+ {
+  "year": 2010,
+  "venue": "ACM SIGGRAPH ASIA 2010 Courses",
+  "title": "Scattered data interpolation and approximation for computer graphics",
+  "authors": "J P Lewis (Weta Digital and Victoria University), Frédéric H Pighin (Google Inc.), Ken Anjyo (OLM Digital)",
+  "links": [
+   [
+    "https://dl.acm.org/doi/abs/10.1145/1900520.1900522",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 96,
+  "slug": "2010-scattered-data-interpolation-and-approximation-for-computer-graphics",
+  "files": [],
+  "video": null,
+  "page": "https://dl.acm.org/doi/abs/10.1145/1900520.1900522"
+ },
+ {
+  "year": 2009,
+  "venue": "SIGGRAPH ASIA",
+  "title": "IDENTIFYING SALIENT POINTS",
+  "authors": "J.P. Lewis (Weta Digital), Ken Anjyo (OLM Digital)",
+  "links": [
+   [
+    "https://dl.acm.org/citation.cfm?id=1667198",
+    "Available From the ACM DL"
+   ]
+  ],
+  "id": 97,
+  "slug": "2009-identifying-salient-points",
+  "files": [],
+  "video": null,
+  "page": "https://dl.acm.org/citation.cfm?id=1667198"
+ },
+ {
+  "year": 2008,
+  "venue": "IEEE INTERNATIONAL SYMPOSIUM ON BIOMEDICAL IMAGING",
+  "title": "ADAPTIVE NON-RIGID REGISTRATION OF 3D KNEE MRI IN DIFFERENT POSES SPACES",
+  "authors": "Taehyun Rhee (University of Southern California), J. P. Lewis (Weta Digital), Krishna Nayak (University of Southern California), Ulrich Neumann (University of Southern California)",
+  "links": [
+   [
+    "http://graphics.usc.edu/cgit/publications/papers/Rhee08_ISBI.pdf",
+    "PDF"
+   ]
+  ],
+  "id": 98,
+  "slug": "2008-adaptive-non-rigid-registration-of-3d-knee-mri-in-different-poses-spac",
+  "files": [
+   {
+    "url": "http://graphics.usc.edu/cgit/publications/papers/Rhee08_ISBI.pdf",
+    "name": "2008-adaptive-non-rigid-registration-of-3d-knee-mri-in-different-poses-spac.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2008,
+  "venue": "MEDICINE MEETS VIRTUAL REALITY (MMVR)",
+  "title": "CREATING AN ANIMATABLE 3D VOLUME HAND MODEL FROM IN VIVO MRI",
+  "authors": "Taehyun Rhee (University of Southern California), J. P. Lewis (Weta Digital), Ulrich Neumann (University of Southern California), Krishna Nayak (University of Southern California)",
+  "links": [
+   [
+    "http://ebooks.iospress.nl/publication/11367",
+    "Available From IOS Press"
+   ]
+  ],
+  "id": 99,
+  "slug": "2008-creating-an-animatable-3d-volume-hand-model-from-in-vivo-mri",
+  "files": [],
+  "video": null,
+  "page": "http://ebooks.iospress.nl/publication/11367"
+ },
+ {
+  "year": 2008,
+  "venue": "LECTURE NOTES IN COMPUTER SCIENCE, VOLUME 5304",
+  "title": "LEARNING OPTICAL FLOW",
+  "authors": "Deqing Sun (Brown University), Stefan Roth (TU Darmstadt), J. P. Lewis (Weta Digital), Michael Black (Brown University)",
+  "links": [
+   [
+    "http://cs.brown.edu/~dqsun/pubs/eccv2008.pdf",
+    "PDF"
+   ]
+  ],
+  "id": 100,
+  "slug": "2008-learning-optical-flow",
+  "files": [
+   {
+    "url": "http://cs.brown.edu/~dqsun/pubs/eccv2008.pdf",
+    "name": "2008-learning-optical-flow.pdf"
+   }
+  ],
+  "video": null,
+  "page": null
+ },
+ {
+  "year": 2007,
+  "venue": "IEEE International Conference on Image Processing",
+  "title": "Shape Priors by Kernel Density Modeling of PCA Residual Structure",
+  "authors": "J. P. Lewis, Iman Mostafavi, GIna Sosinsky, Maryanne E. Martone, Ruth West",
+  "links": [
+   [
+    "https://www.researchgate.net/publication/221119796_Shape_Priors_by_Kernel_Density_Modeling_of_PCA_Residual_Structure",
+    "Available From ResearchGate"
+   ]
+  ],
+  "id": 101,
+  "slug": "2007-shape-priors-by-kernel-density-modeling-of-pca-residual-structure",
+  "files": [],
+  "video": null,
+  "page": "https://www.researchgate.net/publication/221119796_Shape_Priors_by_Kernel_Density_Modeling_of_PCA_Residual_Structure"
+ }
+]

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Публікації Wētā FX: каталог за напрямками та роками</title>
+<meta name="description" content="Неофіційний каталог {{N}} наукових публікацій Wētā FX із PDF та відео.">
+<style>
+:root{color-scheme:light dark;--bg:#f5f7f7;--ink:#14211f;--dim:#53635f;--line:#cfd9d6;--acc:#00665a;--on:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#101817;--ink:#e6eeec;--dim:#9db0ab;--line:#2c3a37;--acc:#6fd3c1;--on:#0b1513}}
+*{box-sizing:border-box}html{scroll-padding-top:5.5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--acc)}:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{max-width:68rem;margin:auto;padding:0 1.25rem}
+header.wrap{padding-block:3rem 1.75rem}h1{font-size:clamp(1.8rem,5vw,2.9rem);line-height:1.1;margin:0 0 .8rem;letter-spacing:-.02em;text-wrap:balance}
+header p{max-width:42rem;margin:0;color:var(--dim)}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-block:1px solid var(--line)}
+.bar .wrap{display:flex;gap:.6rem;padding-block:.7rem;flex-wrap:wrap;align-items:center}
+input,select{font:inherit;color:inherit;background:transparent;border:1px solid var(--line);border-radius:6px;padding:.45rem .6rem;min-width:0}
+select option{color:#14211f;background:#fff}
+input{flex:1 1 13rem}select{flex:0 1 auto;max-width:100%}
+#status{color:var(--dim);font-size:.9rem;margin-left:auto}
+.topic{padding:2.5rem 0 .5rem}h2{font-size:1.6rem;line-height:1.2;margin:0 0 1rem}.count{color:var(--dim);font-weight:400;font-size:1rem}
+.yr{display:grid;grid-template-columns:5.5rem 1fr;border-top:1px solid var(--line)}
+h3{margin:0;padding-top:1.1rem;font-size:1.1rem;font-variant-numeric:tabular-nums;color:var(--acc)}
+.paper{padding:1.1rem 0}.paper+.paper{border-top:1px solid var(--line)}
+h4{margin:0 0 .3rem;font-size:1.08rem;line-height:1.35;overflow-wrap:anywhere}
+.desc{margin:0 0 .4rem;max-width:46rem}.meta,.note{margin:0;color:var(--dim);font-size:.88rem;max-width:46rem}.note{margin-top:.5rem}
+.links{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.7rem}
+.btn{font:inherit;font-size:.9rem;line-height:1.3;padding:.4rem .75rem;border:1px solid var(--line);border-radius:6px;background:none;color:var(--ink);text-decoration:none;cursor:pointer}
+.btn:hover{border-color:var(--acc)}.btn.main{background:var(--acc);border-color:var(--acc);color:var(--on)}
+.player iframe{width:100%;max-width:46rem;aspect-ratio:16/9;border:0;margin-top:.9rem;display:block}
+body:not(.by-year) .tag{display:none}[hidden]{display:none!important}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.5rem 0 3rem;color:var(--dim);font-size:.9rem}footer p{max-width:46rem}
+@media(max-width:640px){header.wrap{padding-top:2rem}.yr{grid-template-columns:1fr}.yr h3{padding-bottom:0}.paper:first-child{padding-top:.4rem}.bar{position:static}select{flex:1 1 45%}#status{margin:0}}
+</style></head><body>
+<header class="wrap"><h1>Публікації Wētā FX</h1>
+<p>{{N}} робіт за {{Y0}}–{{Y1}} роки про симуляції, рендеринг, анімацію та інструменти для кіно. {{V}} із них мають відео.</p></header>
+<div class="bar"><div class="wrap" role="search">
+<input id="q" type="search" placeholder="Назва, автор або тема" aria-label="Пошук">
+<select id="view" aria-label="Групування"><option value="topic">За напрямками</option><option value="year">За роками</option></select>
+<select id="topic" aria-label="Напрямок"><option value="">Усі напрямки</option>{{TOPICOPTS}}</select>
+<select id="year" aria-label="Рік"><option value="">Усі роки</option>{{YEAROPTS}}</select>
+<span id="status" role="status"></span></div></div>
+<main class="wrap" id="main">{{BODY}}</main>
+<p class="wrap" id="empty" hidden>Нічого не знайдено. Змініть запит або скиньте фільтри.</p>
+<footer><div class="wrap"><p>Неофіційний каталог, не пов’язаний із Wētā FX. Перелік узято зі <a href="{{SRC}}">сторінки публікацій Wētā FX</a>. Права на статті й відео належать їхнім авторам і видавцям.</p>
+<p>На цьому сайті зберігаються лише PDF із ліцензією Creative Commons. Решта відкривається з першоджерела. Короткі описи написано для каталогу, це не анотації авторів.</p></div></footer>
+<script>
+const $=s=>document.querySelector(s),main=$('#main'),topics=[...main.children],papers=[...document.querySelectorAll('.paper')];
+const text=new Map(papers.map(p=>[p,p.textContent.toLowerCase()])),home=new Map(papers.map(p=>[p,p.parentNode]));
+const byYear=document.createElement('div');
+[...new Set(papers.map(p=>p.dataset.year))].sort().reverse().forEach(y=>{const s=document.createElement('section');s.className='topic';s.dataset.y=y;
+ const h=document.createElement('h2');h.textContent=y;const l=document.createElement('div');l.className='list';s.append(h,l);byYear.append(s)});
+let view='topic';
+function regroup(v){if(v===view)return;view=v;document.body.classList.toggle('by-year',v==='year');
+ if(v==='year'){[...papers].sort((a,b)=>a.dataset.id-b.dataset.id).forEach(p=>byYear.querySelector(`[data-y="${p.dataset.year}"] .list`).append(p));main.replaceChildren(byYear)}
+ else{papers.forEach(p=>home.get(p).append(p));main.replaceChildren(...topics)}}
+function apply(){regroup($('#view').value);const q=$('#q').value.trim().toLowerCase().split(/\s+/).filter(Boolean),t=$('#topic').value,y=$('#year').value;let n=0;
+ papers.forEach(p=>{const ok=(!t||p.dataset.topic===t)&&(!y||p.dataset.year===y)&&q.every(w=>text.get(p).includes(w));p.hidden=!ok;n+=ok});
+ main.querySelectorAll('.yr,.topic').forEach(g=>g.hidden=!g.querySelector('.paper:not([hidden])'));
+ main.querySelectorAll('.count').forEach(c=>c.textContent=c.closest('.topic').querySelectorAll('.paper:not([hidden])').length);
+ $('#status').textContent=`Показано: ${n}`;$('#empty').hidden=n>0}
+['q','view','topic','year'].forEach(i=>$('#'+i).addEventListener('input',apply));
+document.addEventListener('click',e=>{const b=e.target.closest('[data-video]');if(!b)return;const box=b.closest('.paper').querySelector('.player'),open=box.firstChild;
+ if(open)box.replaceChildren();else{const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.video;f.title='Відео: '+b.closest('.paper').querySelector('h4').textContent;f.allow='fullscreen; picture-in-picture; encrypted-media';f.allowFullscreen=true;box.append(f)}
+ b.setAttribute('aria-expanded',!open);b.textContent=open?'Відео':'Сховати відео'});
+apply();
+</script></body></html>
