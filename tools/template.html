@@ -1,67 +1,197 @@
-<!DOCTYPE html>
-<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Публікації Wētā FX: каталог за напрямками та роками</title>
-<meta name="description" content="Неофіційний каталог {{N}} наукових публікацій Wētā FX із PDF та відео.">
-<style>
-:root{color-scheme:light dark;--bg:#f5f7f7;--ink:#14211f;--dim:#53635f;--line:#cfd9d6;--acc:#00665a;--on:#fff}
-@media(prefers-color-scheme:dark){:root{--bg:#101817;--ink:#e6eeec;--dim:#9db0ab;--line:#2c3a37;--acc:#6fd3c1;--on:#0b1513}}
-*{box-sizing:border-box}html{scroll-padding-top:5.5rem}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
-a{color:var(--acc)}:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.wrap{max-width:68rem;margin:auto;padding:0 1.25rem}
-header.wrap{padding-block:3rem 1.75rem}h1{font-size:clamp(1.8rem,5vw,2.9rem);line-height:1.1;margin:0 0 .8rem;letter-spacing:-.02em;text-wrap:balance}
-header p{max-width:42rem;margin:0;color:var(--dim)}
-.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-block:1px solid var(--line)}
-.bar .wrap{display:flex;gap:.6rem;padding-block:.7rem;flex-wrap:wrap;align-items:center}
-input,select{font:inherit;color:inherit;background:transparent;border:1px solid var(--line);border-radius:6px;padding:.45rem .6rem;min-width:0}
-select option{color:#14211f;background:#fff}
-input{flex:1 1 13rem}select{flex:0 1 auto;max-width:100%}
-#status{color:var(--dim);font-size:.9rem;margin-left:auto}
-.topic{padding:2.5rem 0 .5rem}h2{font-size:1.6rem;line-height:1.2;margin:0 0 1rem}.count{color:var(--dim);font-weight:400;font-size:1rem}
-.yr{display:grid;grid-template-columns:5.5rem 1fr;border-top:1px solid var(--line)}
-h3{margin:0;padding-top:1.1rem;font-size:1.1rem;font-variant-numeric:tabular-nums;color:var(--acc)}
-.paper{padding:1.1rem 0}.paper+.paper{border-top:1px solid var(--line)}
-h4{margin:0 0 .3rem;font-size:1.08rem;line-height:1.35;overflow-wrap:anywhere}
-.desc{margin:0 0 .4rem;max-width:46rem}.meta,.note{margin:0;color:var(--dim);font-size:.88rem;max-width:46rem}.note{margin-top:.5rem}
-.links{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.7rem}
-.btn{font:inherit;font-size:.9rem;line-height:1.3;padding:.4rem .75rem;border:1px solid var(--line);border-radius:6px;background:none;color:var(--ink);text-decoration:none;cursor:pointer}
-.btn:hover{border-color:var(--acc)}.btn.main{background:var(--acc);border-color:var(--acc);color:var(--on)}
-.player iframe{width:100%;max-width:46rem;aspect-ratio:16/9;border:0;margin-top:.9rem;display:block}
-body:not(.by-year) .tag{display:none}[hidden]{display:none!important}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.5rem 0 3rem;color:var(--dim);font-size:.9rem}footer p{max-width:46rem}
-@media(max-width:640px){header.wrap{padding-top:2rem}.yr{grid-template-columns:1fr}.yr h3{padding-bottom:0}.paper:first-child{padding-top:.4rem}.bar{position:static}select{flex:1 1 45%}#status{margin:0}}
-</style></head><body>
-<header class="wrap"><h1>Публікації Wētā FX</h1>
-<p>{{N}} робіт за {{Y0}}–{{Y1}} роки про симуляції, рендеринг, анімацію та інструменти для кіно. {{V}} із них мають відео.</p></header>
-<div class="bar"><div class="wrap" role="search">
-<input id="q" type="search" placeholder="Назва, автор або тема" aria-label="Пошук">
-<select id="view" aria-label="Групування"><option value="topic">За напрямками</option><option value="year">За роками</option></select>
-<select id="topic" aria-label="Напрямок"><option value="">Усі напрямки</option>{{TOPICOPTS}}</select>
-<select id="year" aria-label="Рік"><option value="">Усі роки</option>{{YEAROPTS}}</select>
-<span id="status" role="status"></span></div></div>
-<main class="wrap" id="main">{{BODY}}</main>
-<p class="wrap" id="empty" hidden>Нічого не знайдено. Змініть запит або скиньте фільтри.</p>
-<footer><div class="wrap"><p>Неофіційний каталог, не пов’язаний із Wētā FX. Перелік узято зі <a href="{{SRC}}">сторінки публікацій Wētā FX</a>. Права на статті й відео належать їхнім авторам і видавцям.</p>
-<p>На цьому сайті зберігаються лише PDF із ліцензією Creative Commons. Решта відкривається з першоджерела. Короткі описи написано для каталогу, це не анотації авторів.</p></div></footer>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 36'%3E%3Cpath fill='%23214de7' d='M0 31 13 7Q15 3 20 3h5L12 27Q10 31 5 31ZM13 31 26 7Q28 3 33 3h5L25 27Q23 31 18 31ZM26 31l9.5-17.5L41 24l-1.6 3q-2.2 4-7 4Z'/%3E%3C/svg%3E">
+<title>Публікації Wētā FX — Архів VFX</title>
+<meta name="description" content="Неофіційний каталог наукових публікацій Wētā FX про візуальні ефекти для кіно. Короткі пояснення українською, посилання на статті та відео.">
 <script>
-const $=s=>document.querySelector(s),main=$('#main'),topics=[...main.children],papers=[...document.querySelectorAll('.paper')];
-const text=new Map(papers.map(p=>[p,p.textContent.toLowerCase()])),home=new Map(papers.map(p=>[p,p.parentNode]));
-const byYear=document.createElement('div');
-[...new Set(papers.map(p=>p.dataset.year))].sort().reverse().forEach(y=>{const s=document.createElement('section');s.className='topic';s.dataset.y=y;
- const h=document.createElement('h2');h.textContent=y;const l=document.createElement('div');l.className='list';s.append(h,l);byYear.append(s)});
-let view='topic';
-function regroup(v){if(v===view)return;view=v;document.body.classList.toggle('by-year',v==='year');
- if(v==='year'){[...papers].sort((a,b)=>a.dataset.id-b.dataset.id).forEach(p=>byYear.querySelector(`[data-y="${p.dataset.year}"] .list`).append(p));main.replaceChildren(byYear)}
- else{papers.forEach(p=>home.get(p).append(p));main.replaceChildren(...topics)}}
-function apply(){regroup($('#view').value);const q=$('#q').value.trim().toLowerCase().split(/\s+/).filter(Boolean),t=$('#topic').value,y=$('#year').value;let n=0;
- papers.forEach(p=>{const ok=(!t||p.dataset.topic===t)&&(!y||p.dataset.year===y)&&q.every(w=>text.get(p).includes(w));p.hidden=!ok;n+=ok});
- main.querySelectorAll('.yr,.topic').forEach(g=>g.hidden=!g.querySelector('.paper:not([hidden])'));
- main.querySelectorAll('.count').forEach(c=>c.textContent=c.closest('.topic').querySelectorAll('.paper:not([hidden])').length);
- $('#status').textContent=`Показано: ${n}`;$('#empty').hidden=n>0}
-['q','view','topic','year'].forEach(i=>$('#'+i).addEventListener('input',apply));
-document.addEventListener('click',e=>{const b=e.target.closest('[data-video]');if(!b)return;const box=b.closest('.paper').querySelector('.player'),open=box.firstChild;
- if(open)box.replaceChildren();else{const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.video;f.title='Відео: '+b.closest('.paper').querySelector('h4').textContent;f.allow='fullscreen; picture-in-picture; encrypted-media';f.allowFullscreen=true;box.append(f)}
- b.setAttribute('aria-expanded',!open);b.textContent=open?'Відео':'Сховати відео'});
-apply();
-</script></body></html>
+  document.documentElement.classList.add('enhanced');
+  try {
+    const mode = localStorage.getItem('wetafx-theme');
+    if (mode === 'light' || mode === 'dark') document.documentElement.dataset.theme = mode;
+  } catch {}
+</script>
+<style>
+{{CSS}}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+  <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.6L5 21V4a1 1 0 0 1 1-1Z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.8 14.1A9.2 9.2 0 0 1 9.9 3.2 9 9 0 1 0 20.8 14.1Z"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 2.5h8L20 9v10.5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-15a2 2 0 0 1 2-2Zm7.5 0V9H20M8.5 13h7m-7 4H14"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M10 8.6v6.8l5.5-3.4Z" stroke-width="1.3" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 7v10m6-10v10" stroke-width="2.6"/></symbol>
+  <symbol id="i-run" viewBox="0 0 24 24"><path d="M8 6v12l10-6Z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7l10-5Zm-10 10 10 5 10-5M2 17l10 5 10-5"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M6 18 18 6M6.5 6H18v11.5"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.3"/><rect x="14" y="3" width="7" height="7" rx="1.3"/><rect x="3" y="14" width="7" height="7" rx="1.3"/><rect x="14" y="14" width="7" height="7" rx="1.3"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5" stroke-width="2.2"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+  <symbol id="i-water" viewBox="0 0 24 24"><path d="M2 7q2.5 2.5 5 0t5 0 5 0 5 0M2 12q2.5 2.5 5 0t5 0 5 0 5 0M2 17q2.5 2.5 5 0t5 0 5 0 5 0"/></symbol>
+  <symbol id="i-fire" viewBox="0 0 24 24"><path d="M13 2C5 6 17 9 6 13c-1-2-1-3-1-4-5 11 6 16 12 11 8-7-2-12-4-18Z"/></symbol>
+  <symbol id="i-cloth" viewBox="0 0 24 24"><path d="M2 6c6-9 12 9 20 0M2 10c6-9 12 9 20 0M2 14c6-9 12 9 20 0M2 18c6-9 12 9 20 0"/></symbol>
+  <symbol id="i-face" viewBox="0 0 24 24"><path d="M4 10Q4 2 12 2t8 8c0 7-5 12-8 12s-8-5-8-12Zm4-1v1m8-1v1m-6 6q2 1.5 4 0"/></symbol>
+  <symbol id="i-motion" viewBox="0 0 24 24"><circle cx="16" cy="5" r="2"/><path d="M3 9h4l4-2 5 6h5M4 19l6-2 3-7M11 14l5 3 1 5"/></symbol>
+  <symbol id="i-render" viewBox="0 0 24 24"><path d="m4 19 8-15 8 15H4ZM1 10l11 3 11-5M12 13l11 1"/></symbol>
+  <symbol id="i-material" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18M7 3v18m5-18v18m5-18v18"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="9" r="1.5"/><path d="m6 20 9-9 6 6"/></symbol>
+  <symbol id="i-infra" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 2v3m6-3v3m-6 14v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/><path d="M9 9h6v6H9Z"/></symbol>
+  <symbol id="i-math" viewBox="0 0 24 24"><path d="M2 12c0-12 20 12 20 0S2 24 2 12ZM12 2c12 0-12 20 0 20S0 2 12 2Z"/></symbol>
+  <symbol id="v-bubbles" viewBox="0 0 120 64">
+    <defs><g id="orb">
+      <circle r="21"/><ellipse rx="15" ry="21"/><ellipse rx="7" ry="21"/>
+      <ellipse rx="21" ry="6"/><ellipse rx="21" ry="15"/>
+      <path d="M-21 0h42M0-21v42"/>
+    </g></defs>
+    <use href="#orb" transform="translate(65 28) rotate(26)"/>
+    <use href="#orb" transform="translate(30 43) scale(.46) rotate(-27)"/>
+    <use href="#orb" transform="translate(97 11) scale(.29)"/>
+    <circle cx="40" cy="15" r="3.2"/><circle cx="89" cy="47" r="4.6"/><circle cx="104" cy="38" r="1.8"/>
+    <circle cx="19" cy="24" r="1.7"/><circle cx="44" cy="55" r="2.2"/>
+  </symbol>
+  <symbol id="v-burst" viewBox="0 0 120 64">
+    <defs><g id="ray">
+      <path d="M0 -4 2 -17m0-3 2-11m2 16 1-7m2-5 3-10m-4 26 4-6"/>
+      <circle cx="1" cy="-35" r="1.4"/><circle cx="9" cy="-24" r=".6"/>
+    </g>
+    <g id="fan">
+      <use href="#ray"/><use href="#ray" transform="rotate(27) scale(.8)"/>
+      <use href="#ray" transform="rotate(53) scale(1.12)"/><use href="#ray" transform="rotate(77) scale(.64)"/>
+    </g>
+    </defs><g transform="translate(61 34) scale(1.25 .87)">
+      <use href="#fan"/><use href="#fan" transform="rotate(93)"/>
+      <use href="#fan" transform="rotate(177) scale(.9)"/><use href="#fan" transform="rotate(273) scale(1.08)"/>
+    </g>
+  </symbol>
+  <symbol id="v-ribbon" viewBox="0 0 120 64">
+    <path d="M0 29Q28 56 54 21T120 23M0 32Q28 54 54 24T120 26M0 35Q28 52 54 27T120 29
+      M0 38Q28 50 54 30T120 32M0 41Q28 48 54 33T120 35M0 44Q28 46 54 36T120 38
+      M0 47Q28 44 54 39T120 41M0 50Q28 42 54 42T120 44M0 53Q28 40 54 45T120 47
+      M0 56Q28 38 54 48T120 50M0 59Q28 36 54 51T120 53"/>
+  </symbol>
+  <symbol id="v-mesh" viewBox="0 0 120 64">
+    <path d="M24 35 32 9 67 3 85 27 94 39 63 57 33 54ZM32 9 46 23 24 35 55 43 33 54
+      M46 23 55 43 63 57 85 27 46 23 67 3 55 43 85 27 32 9M94 39 55 43M85 27 100 12 67 3M94 39 100 12"/>
+  </symbol>
+  <symbol id="v-strands" viewBox="0 0 120 64">
+    <g id="strand"><path d="M0 14Q61 3 58 34T120 54M0 17Q60 6 61 32T120 51M0 20Q58 7 64 30T120 48"/></g>
+    <use href="#strand" transform="translate(0 -9)"/><use href="#strand" transform="translate(2 9)"/>
+  </symbol>
+</svg>
+<a href="#catalog" class="skip">До каталогу</a>
+<header>
+  <div class="wrap mast">
+    <div class="brand">
+      <svg viewBox="0 0 44 36" fill="currentColor" aria-hidden="true">
+        <path d="M0 31 13 7Q15.2 3 20 3h5L12 27Q9.8 31 5 31Z"/>
+        <path d="M13 31 26 7Q28.2 3 33 3h5L25 27Q22.8 31 18 31Z"/>
+        <path d="m26 31 9.5-17.5L41 24l-1.6 3q-2.2 4-7 4Z"/>
+      </svg>Архів VFX
+    </div>
+    <div class="utilities js">
+      <button type="button" id="saved" aria-pressed="false" title="Показати збережені">
+        <svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg><span>Збережені</span><span id="saved-count">0</span>
+      </button>
+      <div class="switch theme" role="group" aria-label="Тема сторінки">
+        <button type="button" data-theme="light" aria-label="Світла тема" title="Світла тема"><svg class="icon" aria-hidden="true"><use href="#i-sun"/></svg></button>
+        <button type="button" data-theme="dark" aria-label="Темна тема" title="Темна тема"><svg class="icon" aria-hidden="true"><use href="#i-moon"/></svg></button>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="intro">
+  <div class="wrap hero">
+    <div class="headline">
+      <h1>Публікації<br><span lang="en">Wētā FX</span></h1>
+      <p>Простими словами про науку й технології, що стоять за візуальними ефектами в кіно.</p>
+      <div class="stats">
+        <span><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>{{N}} публікації</span>
+        <span><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>{{V}} відео</span>
+        <span><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>{{Y0}}–{{Y1}}</span>
+      </div>
+    </div>
+    <div class="simulation js">
+      <canvas id="wave" aria-hidden="true"></canvas>
+      <div class="annotation" aria-hidden="true"><span>01</span> Симуляція води</div>
+      <button type="button" id="wave-toggle" aria-label="Призупинити рух хвилі" title="Призупинити рух хвилі">
+        <svg class="icon" aria-hidden="true"><use href="#i-pause"/></svg>
+      </button>
+    </div>
+  </div>
+</div>
+<div id="catalog" tabindex="-1">
+  <div class="bar js">
+    <div class="wrap filters" role="search" aria-label="Фільтри каталогу">
+      <label class="search control">
+        <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+        <input type="search" id="q" placeholder="Пошук за назвою, автором, темою" autocomplete="off" aria-label="Пошук за назвою, автором, темою або описом" aria-keyshortcuts="/">
+        <kbd>/</kbd>
+      </label>
+      <label class="control select topic-filter">
+        <svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg>
+        <select id="topic" aria-label="Напрямок"><option value="">Усі напрямки</option>{{TOPICOPTS}}</select>
+        <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg>
+      </label>
+      <label class="control select year-filter">
+        <svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>
+        <select id="year" aria-label="Рік"><option value="">Усі роки</option>{{YEAROPTS}}</select>
+        <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg>
+      </label>
+      <button class="control" id="video" type="button" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>З відео</button>
+    </div>
+  </div>
+  <div class="wrap controls js">
+    <div id="view" role="group" aria-label="Групування">
+      <button type="button" data-group="topic" aria-pressed="true">За напрямками</button>
+      <button type="button" data-group="year" aria-pressed="false">За роками</button>
+    </div>
+    <div class="result">
+      <span id="status" role="status">Показано {{N}} з {{N}}</span>
+      <div class="switch layout" role="group" aria-label="Вигляд карток">
+        <button type="button" data-layout="grid" aria-pressed="true" aria-label="Сітка" title="Сітка"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg></button>
+        <button type="button" data-layout="list" aria-pressed="false" aria-label="Список" title="Список"><svg class="icon" aria-hidden="true"><use href="#i-list"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <div class="wrap applied" hidden>
+    <button type="button" id="saved-chip" hidden>Збережені<svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <button type="button" id="reset">Скинути фільтри<svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+  <main class="wrap" id="main">{{BODY}}</main>
+  <div class="wrap" id="empty" hidden>
+    <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+    <h2>Нічого не знайдено</h2>
+    <p>Змініть запит або скиньте фільтри.</p>
+    <button type="button" class="btn main" id="show-all">Показати всі публікації</button>
+  </div>
+</div>
+<footer><div class="wrap">
+  <p>Неофіційний каталог, не пов’язаний із Wētā FX. Перелік узято зі <a href="{{SRC}}">сторінки публікацій Wētā FX</a>. Права на статті й відео належать їхнім авторам і видавцям.</p>
+  <p>На цьому сайті зберігаються лише PDF із ліцензією Creative Commons. Решта відкривається з першоджерела. Короткі описи написано для каталогу, це не анотації авторів.</p>
+</div></footer>
+<button type="button" id="top" aria-label="На початок" title="На початок" hidden><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></button>
+<dialog id="viewer" aria-labelledby="video-title">
+  <div class="dialog-head">
+    <h2 lang="en" id="video-title"></h2>
+    <button type="button" aria-label="Закрити відео" autofocus><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+  <div class="player"></div>
+</dialog>
+<script>
+{{JS}}
+</script>
+<script>
+{{ART}}
+</script>
+</body>
+</html>

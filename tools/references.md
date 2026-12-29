@@ -1,0 +1,76 @@
+# Джерела коротких описів
+
+Номер відповідає полю `id` у `source.json` і ключу в `descriptions.json`.
+
+Для 39 описів із позначкою `paper` використано надані уривки статей та матеріалів доповідей. У п’яти випадках були доступні й додатки (2, 8, 9, 17, 18). Імена вихідних файлів наведено в `files` відповідної публікації.
+
+## Відкриті джерела
+
+Для `abstract` використано анотації, вступи, описи доповідей та курсів. Для роботи 68 доступний вторинний огляд. Посилання нижче вказують на джерела переказу. Вони можуть відрізнятися від посилань у каталозі Wētā FX.
+
+- 3 · [Differentiating Variance for Variance-Aware Inverse Rendering](https://projects.shuangz.com/psdr-var-sa24/)
+- 19 · [Ray Tracing of Blobbies](https://link.springer.com/chapter/10.1007/978-1-4842-7185-8_35)
+- 21 · [Model Predictive Control with a Visuomotor System for Physics-based Character Animation](https://vml.kaist.ac.kr/assets/Contents/Publications/International/2019HaegwangEom_TOG/2019HaegwangEom.pdf#page=1)
+- 26 · [Shape Targeting: A Versatile Active Elasticity Constitutive Model](https://www.siggraph.org/wp-content/uploads/2020/08/SIGGRAPH-20-TALKS.html)
+- 27 · [Path tracing in production: part 1: modern path tracing](https://www.siggraph.org/wp-content/uploads/2019/07/OpenAcess-for-SIGGRAPH-2019-Courses.html)
+- 28 · [Interactive editing of performance-based facial animation](https://www.siggraph.org/wp-content/uploads/2019/12/SA-2019-technical-Briefs.html)
+- 29 · [Path guiding in production](https://cgg.mff.cuni.cz/~jirka/path-guiding-in-production/2019/index.htm)
+- 30 · [Path tracing in production: part 2: making movies](https://jo.dreggn.org/home/2019_sigcourse_ptp2.pdf#page=1)
+- 31 · [OpenVDB](https://www.siggraph.org/wp-content/uploads/2019/07/OpenAcess-for-SIGGRAPH-2019-Courses.html)
+- 32 · [Using moments to represent bounded signals for spectral rendering](https://momentsingraphics.de/Siggraph2019.html)
+- 36 · [Path tracing in production](https://jo.dreggn.org/home/2018_sigcourse_ptp.pdf#page=2)
+- 37 · [Manuka: A Batch-Shading Architecture for Spectral Path Tracing in Movie Production](https://jo.dreggn.org/home/2018_manuka.pdf#page=1)
+- 38 · [Sequence alignment with the hilbert-schmidt independence criterion](https://scribblethink.org/Work/Pdfs/campbell_SequenceAlignmentWithTheHilbertschmidtIndependenceCriterion.pdf#page=1)
+- 39 · [A scheme for storing object ID manifests in openEXR images](https://www.siggraph.org/sites/default/files/DigiPro%20%2718-%20Proceedings%20of%20the%208th%20Annual%20Digital%20Production%20Symposium.html)
+- 40 · [An implicit frictional contact solver for adaptive cloth simulation](https://doi.org/10.1145/3197517.3201308)
+- 41 · [Optimal and interactive keyframe selection for motion capture](https://doi.org/10.1145/3283254.3283256)
+- 42 · [Path tracing in production - part 2: making movies](https://jo.dreggn.org/path-tracing-in-production/part2.pdf#page=3)
+- 43 · [Path tracing in production - part 1: production renderers](https://www.seanet.com/~myandper/abstract/sig17course.htm)
+- 44 · [Sparse Rig Parameter Optimization for Character Animation](https://diglib.eg.org/items/27f49f06-7fec-42b6-8cf0-a18201f7b471)
+- 45 · [CREATING AN ACTOR-SPECIFIC FACIAL RIG FROM PERFORMANCE CAPTURE](https://www.researchgate.net/publication/305278616_Creating_an_actor-specific_facial_rig_from_performance_capture)
+- 46 · [SKETCH-BASED MOTION EDITING FOR ARTICULATED CHARACTERS](https://vml.kaist.ac.kr/assets/Contents/Publications/International/2016ByungkukChoi_TOG/2016ByungkukChoi_TOG.pdf#page=1)
+- 47 · [LARGE SCALE VFX PIPELINES](https://www.siggraph.org/wp-content/uploads/2025/08/DigiPro-16.html)
+- 48 · [Strongly-Typed Recurrent Neural Networks](https://proceedings.mlr.press/v48/balduzzi16.html)
+- 49 · [Adjoint-driven Russian roulette and splitting in light transport simulation](https://doi.org/10.1145/2897824.2925912)
+- 50 · [The path-tracing revolution in the movie industry](https://www.seanet.com/~myandper/abstract/sig15course.htm)
+- 52 · [Adaptive Nonlinearity for Collisions in Complex Rod Assemblies](https://studios.disneyresearch.com/2014/07/27/adaptive-nonlinearity-for-collisions-in-complex-rod-assemblies/)
+- 53 · [Fast Implicit Simulation of Flexible Trees](https://www.researchgate.net/profile/Xian-Xiao-10)
+- 56 · [HERO WAVELENGTH SPECTRAL SAMPLING](https://onlinelibrary.wiley.com/doi/full/10.1111/cgf.12419)
+- 57 · [CAN WE SOLVE THE PIPELINE PROBLEM?](https://www.cs.auckland.ac.nz/~cristian/crispapers/p25-lewis.pdf#page=1)
+- 58 · [SKY BROWSER: SEARCH FOR HDR SKY MAPS](https://diglib.eg.org/server/api/core/bitstreams/e4e5a784-2a43-4998-b703-a3e2a7482b95/content#page=1)
+- 59 · [A FIBER SCATTERING MODEL WITH NON-SEPARABLE LOBES](https://eugenedeon.com/pdfs/nonsephair2014slides.pdf#page=4)
+- 60 · [Skinning: real-time shape deformation](https://www.skinning.org/)
+- 61 · [A comprehensive framework for rendering layered materials](https://research.cs.cornell.edu/layered-sg14/)
+- 63 · [Efficient real-time shadows](https://repositum.tuwien.at/handle/20.500.12708/54954)
+- 65 · [A Blendshape Model that Incorporates Physical Interaction](https://vgl.ict.usc.edu/Publications/2012/A%20Blendshape%20Model%20That%20Incorporates%20Physical%20Interaction.pdf#page=1)
+- 67 · [OUT-OF-CORE COMPUTATIONS OF HIGH-RESOLUTION LEVEL SETS BY MEANS OF CODE TRANSFORMATION](https://ken.museth.org/Publications_files/Christensen-etal_JSC11.pdf#page=1)
+- 68 · [A FACIAL COMPOSITE EDITOR FOR BLENDSHAPE CHARACTERS](https://enriquevelasco.com/papers/ma-facial-composite-2012)
+- 69 · [SYNTHESIZING WAVES FROM ANIMATED HEIGHT FIELDS](https://pure.au.dk/portal/en/publications/synthesizing-waves-from-animated-height-fields/)
+- 71 · [SPACETIME EXPRESSION CLONING FOR BLENDSHAPES](https://pure.kaist.ac.kr/en/publications/spacetime-expression-cloning-for-blendshapes/)
+- 72 · [IS THERE A UNIVERSAL IMAGE GENERATOR?](https://www.sciencedirect.com/science/article/pii/S009630031100868X)
+- 73 · [Real-Time Disparity Map-Based Pictorial Depth Cue Enhancement](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1467-8659.2012.03006.x)
+- 74 · [AN ENERGY-CONSERVING HAIR REFLECTANCE MODEL](https://eugenedeon.com/pdfs/egsrhair.pdf#page=1)
+- 76 · [ARTIST FRIENDLY FACIAL ANIMATION RETARGETING](https://doi.org/10.1145/2070781.2024196)
+- 78 · [A QUANTIZED-DIFFUSION MODEL FOR RENDERING TRANSLUCENT MATERIALS](https://naml.us/paper/deon2011_subsurface.pdf#page=1)
+- 79 · [EDGE-AWARE INPAINTING USING ORIENTED (BI)HARMONIC INTERPOLATION](https://www.academia.edu/64915278/Edge_aware_inpainting_with_oriented_bi_harmonic_interpolation)
+- 80 · [RBF INTERPOLATION AND GAUSSIAN PROCESS REGRESSION THROUGH AN RKHS FORMULATION](https://api.lib.kyushu-u.ac.jp/opac_download_md/19581/JMI2011A-6.pdf#page=2)
+- 81 · [A DATABASE AND EVALUATION METHODOLOGY FOR OPTICAL FLOW](https://vision.middlebury.edu/flow/floweval-ijcv2011.pdf#page=1)
+- 82 · [SCAN-BASED VOLUME ANIMATION DRIVEN BY LOCALLY ADAPTIVE ARTICULATED REGISTRATIONS](https://pubmed.ncbi.nlm.nih.gov/21233517/)
+- 83 · [MSBVH: an efficient acceleration data structure for ray traced motion blur](https://www.gruenschloss.org/)
+- 84 · [Weighted pose space editing for facial animation](https://pure.kaist.ac.kr/en/publications/weighted-pose-space-editing-for-facial-animation/)
+- 85 · [Multilinear Pose and Body Shape Estimation of Dressed Subjects from Image Sets](https://www.informatik.uni-marburg.de/~thormae/paper/CVPR10_factorization.pdf#page=1)
+- 86 · [PANTARAY: FAST RAY-TRACED OCCLUSION CACHING OF MASSIVE SCENES](https://research.nvidia.com/publication/2010-07_pantaray-fast-ray-traced-occlusion-caching-massive-scenes)
+- 88 · [ISSUES IN ADAPTING RESEARCH ALGORITHMS TO STEREOSCOPIC VISUAL EFFECTS](https://ca.linkedin.com/in/sylwan)
+- 89 · [A PARALLEL MULTIGRID POISSON SOLVER FOR FLUIDS SIMULATION ON LARGE GRIDS](https://math.ucdavis.edu/~jteran/papers/MST10.pdf#page=1)
+- 92 · [STABLE AND EFFICIENT DIFFERENTIAL IK](https://www.researchgate.net/publication/240319712_Stable_and_efficient_differential_inverse_kinematics)
+- 94 · [THE APPLICATION OF VISION ALGORITHMS TO VISUAL EFFECTS PRODUCTION](https://www.academia.edu/90939929/The_Application_of_Vision_Algorithms_to_Visual_Effects_Production)
+- 95 · [COMPUTATIONAL PHYSICS IN FILM](https://cs.uwaterloo.ca/~c2batty/papers/Bridson10.pdf#page=2)
+- 96 · [Scattered data interpolation and approximation for computer graphics](https://history.siggraph.org/wp-content/uploads/2025/07/2010-SA_Courses_Lewis_Scattered-Data-Interpolation-and-Approximation.pdf#page=5)
+- 97 · [IDENTIFYING SALIENT POINTS](https://www.siggraph.org/asia2009/for_attendees/ProgramGuide.pdf#page=122)
+- 98 · [ADAPTIVE NON-RIGID REGISTRATION OF 3D KNEE MRI IN DIFFERENT POSES SPACES](https://www.researchgate.net/publication/221624396_Adaptive_non-rigid_registration_of_3D_knee_MRI_in_different_pose_spaces)
+- 99 · [CREATING AN ANIMATABLE 3D VOLUME HAND MODEL FROM IN VIVO MRI](https://pubmed.ncbi.nlm.nih.gov/18391330/)
+- 101 · [Shape Priors by Kernel Density Modeling of PCA Residual Structure](https://scribblethink.org/Work/Pdfs/NCMIR_ICIP.pdf#page=1)
+
+## За назвою
+
+- 20 · [ML/DL roundup, програма SIGGRAPH 2020](https://www.siggraph.org/wp-content/uploads/2020/08/ACM-SIGGRAPH-2020-Courses.html). У програмі вказано назву та автора курсу. Зміст занять підтвердити не вдалося.
