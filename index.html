@@ -105,20 +105,28 @@ h1 span{color:var(--accent);letter-spacing:-.035em;word-spacing:.04em}
 .stats span{gap:.45rem;white-space:nowrap}
 .stats .icon{width:1.12rem;color:var(--accent)}
 .simulation{position:absolute;z-index:-1;inset:0 min(-6vw,(var(--max) - 100vw)/2) 0 37%;user-select:none}
-#wave{display:block;width:100%;height:100%;mask-image:linear-gradient(90deg,transparent,#000 15%);pointer-events:none}
-.annotation{position:absolute;right:max(9.5%,(100vw - var(--max)) / 2);top:16%;display:flex;align-items:center;gap:.52rem;font:500 .7rem/1.3 ui-monospace,"SFMono-Regular",Consolas,monospace;color:var(--body);letter-spacing:.01em}
+#wave{display:block;width:100%;height:100%;mask-image:linear-gradient(90deg,transparent,#000 15%)}
+.annotation{pointer-events:none;position:absolute;right:max(9.5%,(100vw - var(--max)) / 2);top:16%;display:flex;align-items:center;gap:.52rem;font:500 .7rem/1.3 ui-monospace,"SFMono-Regular",Consolas,monospace;color:var(--body);letter-spacing:.01em}
 .annotation span{color:var(--accent)}
 .annotation span:before{content:'['}
 .annotation span:after{content:']'}
 .annotation:before{content:'';position:absolute;border-top:1px solid var(--accent);border-left:1px solid var(--accent);transform:skewX(-42deg);transform-origin:top right;right:calc(100% + .75rem);top:50%;height:1.9rem;width:2.25rem;opacity:.55}
 .annotation:after{content:'';position:absolute;right:calc(100% + 4.55rem);top:calc(50% + 1.7rem);background:var(--accent);width:.36rem;height:.36rem;border-radius:50%}
 #wave-toggle,#top{border-radius:50%;width:2.55rem;height:2.55rem;box-shadow:var(--shadow);background:var(--surface);border:1px solid var(--stroke)}
-#wave-toggle{position:absolute;right:max(8.5%,(100vw - var(--max)) / 2);bottom:1.85rem}
+#wave-toggle{
+  position:absolute;right:max(var(--gutter),(100vw - var(--max))/2);
+  top:-4rem;width:auto;border-radius:2rem;font-size:.85rem;font-weight:560;
+  padding:0 .94rem 0 .7rem;gap:.3rem;
+}
+#wave-toggle[aria-disabled=true]{cursor:default;color:var(--muted)}
+.bar.docked #wave-toggle{top:.84rem;width:3.4rem;height:3.4rem;padding:0;border-radius:.875rem}
+.bar.docked #wave-toggle span{display:none}
+.bar.docked .filters{padding-right:4.15rem}
 #wave-toggle:hover,#top:hover{border-color:var(--accent);color:var(--accent)}
 #top{position:fixed;bottom:1rem;right:1rem;z-index:2;box-shadow:0 .25rem 1.25rem var(--halo)}
 /* Поєднання фільтрів */
 .bar{background:var(--bg);position:sticky;top:0;z-index:3;padding:.84rem 0}
-.bar.pinned{box-shadow:0 1px var(--line),0 4px 14px #071b4d06}
+.bar.docked{box-shadow:0 1px var(--line),0 4px 14px #071b4d06}
 .filters{gap:.75rem}
 .control{height:3.4rem;background:var(--surface);border:1px solid var(--stroke);border-radius:.875rem;padding:0 1.06rem;gap:.65rem;min-width:0;box-shadow:var(--shadow);font-size:.97rem;letter-spacing:-.008em;font-weight:500}
 .control:hover{border-color:var(--muted)}
@@ -144,7 +152,7 @@ option{background:var(--surface);color:var(--ink)}
 #view{gap:1.68rem}
 #view button{position:relative;padding:1.07rem 0 1.2rem;border-radius:2px;font-size:.99rem;font-weight:570;color:var(--muted);letter-spacing:-.016em}
 #view [aria-pressed=true],#view button:hover,.layout [aria-pressed=true]{color:var(--accent)}
-#view [aria-pressed=true]:after{content:"";position:absolute;inset:auto 0 -1px;height:3px;background:currentColor;border-radius:4px}
+#view [aria-pressed=true] .rail{transform-origin:0 50%;pointer-events:none;position:absolute;inset:auto 0 -1px;height:3px;background:currentColor;border-radius:4px}
 .result{gap:1rem;padding-bottom:.24rem}
 #status{font-size:.895rem;color:var(--muted);font-variant-numeric:tabular-nums}
 .layout .icon{width:1.1rem}
@@ -157,11 +165,16 @@ option{background:var(--surface);color:var(--ink)}
 /* Напрямки, роки та картки */
 .topic{padding-top:1.65rem;padding-bottom:.55rem}
 .topic h2{display:flex;align-items:center;gap:.7rem;margin-bottom:1.24rem;font-size:clamp(1.48rem,2vw,1.95rem);letter-spacing:-.026em;line-height:1.2;font-weight:650}
-.topic h2 .icon{width:1.16em;height:1.16em;color:var(--accent);stroke-width:2}
-.count{font-size:.85rem;min-width:1.85rem;min-height:1.58rem;align-self:center}
+.topic h2 .icon{width:1.16em;height:1.16em;color:var(--tone,var(--accent));stroke-width:2}
+.trace{display:block;width:9.8rem;height:3.9rem;order:2;margin-block:-.85rem;flex:none;color:var(--tone,var(--accent));opacity:.9}
+.topic h2:has(.trace)::after{content:'';flex:1;height:1px;margin-inline:.65rem;background:linear-gradient(to right,var(--line),var(--stroke),transparent)}
+.count{font-size:.85rem;min-width:1.85rem;min-height:1.58rem;align-self:center;white-space:nowrap;flex:none}
 .list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.15rem}
 .yr{display:contents}
-.paper{position:relative;display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:1.14rem;box-shadow:var(--shadow);padding:1.42rem 1.5rem 1.32rem;transition:box-shadow .2s,border-color .2s;min-width:0;overflow-wrap:anywhere}
+.paper{position:relative;isolation:isolate;display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:1.14rem;box-shadow:var(--shadow);padding:1.42rem 1.5rem 1.32rem;transition:box-shadow .2s,border-color .2s;min-width:0;overflow-wrap:anywhere}
+.glow{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden;border-radius:inherit}
+.glow span{position:absolute;left:-10rem;top:-10rem;width:20rem;height:20rem;opacity:.085;
+  background:radial-gradient(closest-side,var(--tone,var(--accent)),transparent)}
 .paper:hover,.paper:focus-within{border-color:var(--stroke);box-shadow:0 7px 25px var(--halo)}
 .meta{gap:.65rem;min-width:0;margin-right:-.55rem;margin-bottom:1.07rem}
 .year{white-space:nowrap;flex:none;font:600 .84rem/1.5 ui-monospace,"SFMono-Regular",Consolas,monospace;letter-spacing:-.02em;padding:.23rem .57rem;color:var(--tone,var(--accent));background:var(--tint,var(--soft));border-radius:.45rem}
@@ -170,16 +183,18 @@ option{background:var(--surface);color:var(--ink)}
 .save:hover{color:var(--accent);background:var(--soft)}
 .vignette{width:clamp(2.9rem,100% - 13.3rem,31%);height:3.65rem;flex:none;margin:-1.12rem 0 -.94rem auto;fill:none;stroke:var(--tone,var(--accent));stroke-width:.95;opacity:.52;mask-image:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent);pointer-events:none}
 .vignette+.save{margin-left:0}
+canvas.vignette{color:var(--tone,var(--accent));opacity:.84;mask-image:none;flex-shrink:0}
+
 .variant-1{transform:scaleX(-1)}
 .variant-2{transform:scale(.85) rotate(-9deg)}
 .variant-3{transform:rotate(180deg)}
-.list-view .vignette{display:none}
-.paper[data-topic="fire"]{--tone:#b2470b;--tint:#fff0e5}
-.paper[data-topic="cloth"],.paper[data-topic="material"]{--tone:#6944be;--tint:#f1ebff}
-.paper[data-topic="motion"],.paper[data-topic="face"]{--tone:#06675d;--tint:#dcf6f3}
-[data-theme="dark"] .paper[data-topic="fire"]{--tone:#ffae82;--tint:#43291e}
-[data-theme="dark"] :is(.paper[data-topic="cloth"],.paper[data-topic="material"]){--tone:#c4abff;--tint:#302847}
-[data-theme="dark"] :is(.paper[data-topic="motion"],.paper[data-topic="face"]){--tone:#77e2ca;--tint:#163935}
+.list-view svg.vignette{display:none}
+:is(#fire,.paper[data-topic="fire"]){--tone:#b2470b;--tint:#fff0e5}
+:is(#cloth,#material,#math,.paper[data-topic="cloth"],.paper[data-topic="material"],.paper[data-topic="math"]){--tone:#6944be;--tint:#f1ebff}
+:is(#motion,#face,#image,.paper[data-topic="motion"],.paper[data-topic="face"],.paper[data-topic="image"]){--tone:#06675d;--tint:#dcf6f3}
+[data-theme="dark"] :is(#fire,.paper[data-topic="fire"]){--tone:#ffae82;--tint:#43291e}
+[data-theme="dark"] :is(#cloth,#material,#math,.paper[data-topic="cloth"],.paper[data-topic="material"],.paper[data-topic="math"]){--tone:#c4abff;--tint:#302847}
+[data-theme="dark"] :is(#motion,#face,#image,.paper[data-topic="motion"],.paper[data-topic="face"],.paper[data-topic="image"]){--tone:#77e2ca;--tint:#163935}
 .copy{flex:1}
 .tag{display:none}
 .by-year .tag{display:block;font-size:.85rem;color:var(--accent);margin-bottom:.54rem;font-weight:560}
@@ -223,6 +238,7 @@ body:has(dialog[open]){overflow:hidden}
 @media(min-width:60rem){
   .list-view .paper{display:grid;grid-template-columns:10.5rem minmax(0,1fr) minmax(14rem,24%);gap:1.5rem;align-items:start}
   .list-view .meta{display:block;margin:0}
+  .list-view canvas.vignette{display:block;width:6.2rem;height:2.65rem;margin:.55rem 0 0}
   .list-view .venue{display:block;white-space:normal;margin-top:1rem}
   .list-view .save{position:absolute;top:1.15rem;left:6.5rem;margin:0}
   .list-view .actions{margin:0;flex-direction:column;gap:.8rem}
@@ -232,11 +248,13 @@ body:has(dialog[open]){overflow:hidden}
 }
 @media(max-width:75rem){
   :root{--gutter:4vw}
+  .bar.docked .filters{padding-right:8.3rem}
+  #top{position:absolute;inset:.84rem calc(var(--gutter) + 4.15rem) auto auto;
+    width:3.4rem;height:3.4rem;border-radius:.875rem;box-shadow:var(--shadow)}
   .paper{padding:1.23rem}
   .list{gap:.88rem}
   .stats{gap:1rem}
   .annotation{font-size:.65rem;right:9%}
-  #wave-toggle{right:8.5%}
   .btn.source{margin:0}
   .headline p{max-width:23rem}
 }
@@ -246,6 +264,7 @@ body:has(dialog[open]){overflow:hidden}
   .filters{gap:.55rem}
   .control{font-size:.92rem}
   .search{padding-inline:.9rem}
+  .bar.docked .search input::placeholder{font-size:.9rem}
   .topic-filter{width:11.7rem}
   .year-filter{width:9.25rem}
   .annotation:before,.annotation:after{display:none}
@@ -258,8 +277,11 @@ body:has(dialog[open]){overflow:hidden}
   .filters{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.72fr) auto}
   .search{grid-column:1/-1}
   .control{width:auto;height:3rem}
-  .bar{position:relative}
-  html{scroll-padding-top:1.5rem}
+  .bar.docked .filters{padding-right:0}
+  .bar.docked .search{margin-right:7.15rem}
+  .bar.docked #wave-toggle,#top{width:3rem;height:3rem}
+  #top{right:calc(var(--gutter) + 3.55rem)}
+  html{scroll-padding-top:8.7rem}
   .hero{padding-block:2rem 1rem}
   .headline{width:50%}
   h1{font-size:clamp(3.55rem,8.4vw,4.6rem)}
@@ -269,7 +291,8 @@ body:has(dialog[open]){overflow:hidden}
   .stats .icon{width:1rem}
   .simulation{left:42%}
   .annotation{display:none}
-  #wave-toggle{bottom:1rem;width:2.2rem;height:2.2rem}
+  #wave-toggle{top:-3rem;height:2.3rem}
+  .trace{width:7.5rem;height:3rem;margin-block:-.5rem}
   .topic{padding-top:1.55rem}
   .topic h2{margin-bottom:1rem}
   .btn{min-height:2.65rem}
@@ -288,7 +311,8 @@ body:has(dialog[open]){overflow:hidden}
   .stats{margin-top:1rem;gap:clamp(.65rem,3.6vw,1.5rem);font-size:clamp(.79rem,3.4vw,.92rem)}
   .simulation{position:relative;inset:auto;z-index:0;height:clamp(9.8rem,43vw,14rem);margin:.25rem calc(-1 * var(--gutter)) 0}
   #wave{mask-image:none}
-  #wave-toggle{right:var(--gutter);bottom:.3rem}
+  #wave-toggle{top:-2.85rem;font-size:.8rem}
+  .bar.docked #wave-toggle,#top{height:3.12rem}
   .filters{gap:.5rem;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) auto}
   .control{border-radius:.72rem;gap:.43rem;font-size:.875rem;height:2.8rem}
   .search{height:3.12rem}
@@ -306,6 +330,9 @@ body:has(dialog[open]){overflow:hidden}
   #status{font-size:.8rem}
   .topic{padding-top:1.4rem}
   .topic h2{font-size:1.42rem;gap:.52rem;overflow-wrap:anywhere}
+  .topic h2:has(.trace) .icon,.topic h2:has(.trace)::after{display:none}
+  .trace{order:-1;width:4.75rem;height:2.32rem;margin-block:-.2rem}
+  .list-view canvas.vignette{width:4.5rem;height:2.25rem;margin-block:-.2rem}
   .list{grid-template-columns:minmax(0,1fr)}
   .list-view .paper{padding:1rem;border-radius:.8rem}
   .list-view h4{font-size:1.08rem}
@@ -314,7 +341,6 @@ body:has(dialog[open]){overflow:hidden}
   .list-view .desc{font-size:.92rem}
   .btn.source{margin-left:auto}
   .applied{margin-top:.75rem}
-  #top{right:.75rem}
 }
 @media(max-width:34rem){
   #saved span:first-of-type{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
@@ -333,7 +359,7 @@ body:has(dialog[open]){overflow:hidden}
   .stats{gap:.5rem;font-size:.76rem}
   .stats span{gap:.2rem}
   .stats .icon{width:.9rem}
-  .search input::placeholder{font-size:.83rem}
+  .search input::placeholder,.bar.docked .search input::placeholder{font-size:.83rem}
   #video{padding-inline:.58rem}
   #video .icon{display:none}
   .filters{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) auto;gap:.4rem}
@@ -348,8 +374,11 @@ body:has(dialog[open]){overflow:hidden}
   .switch button[aria-pressed=true]{outline:2px solid var(--ink)}
 }
 .theme-switch *,.theme-switch *::before,.theme-switch *::after{transition:none!important}
+.motion-off *,.motion-off *::before,.motion-off *::after{transition:none!important;animation:none!important}
+.motion-off :is(button,.btn):active{transform:none}
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  :is(button,.btn):active{transform:none}
 }
 @media(forced-colors:active){
   .btn,button,.control{border:1px solid ButtonText}
@@ -464,14 +493,15 @@ body:has(dialog[open]){overflow:hidden}
     <div class="simulation js">
       <canvas id="wave" aria-hidden="true"></canvas>
       <div class="annotation" aria-hidden="true"><span>01</span> Симуляція води</div>
-      <button type="button" id="wave-toggle" aria-label="Призупинити рух хвилі" title="Призупинити рух хвилі">
-        <svg class="icon" aria-hidden="true"><use href="#i-pause"/></svg>
-      </button>
     </div>
   </div>
 </div>
 <div id="catalog" tabindex="-1">
   <div class="bar js">
+    <button type="button" id="wave-toggle" aria-label="Призупинити анімацію на сторінці" title="Призупинити анімацію на сторінці">
+      <svg class="icon" aria-hidden="true"><use href="#i-pause"/></svg><span>Пауза</span>
+    </button>
+    <button type="button" id="top" aria-label="На початок" title="На початок" hidden><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></button>
     <div class="wrap filters" role="search" aria-label="Фільтри каталогу">
       <label class="search control">
         <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
@@ -493,8 +523,8 @@ body:has(dialog[open]){overflow:hidden}
   </div>
   <div class="wrap controls js">
     <div id="view" role="group" aria-label="Групування">
-      <button type="button" data-group="topic" aria-pressed="true">За напрямками</button>
-      <button type="button" data-group="year" aria-pressed="false">За роками</button>
+      <button type="button" data-group="topic" aria-pressed="true">За напрямками<span class="rail" aria-hidden="true"></span></button>
+      <button type="button" data-group="year" aria-pressed="false">За роками<span class="rail" aria-hidden="true"></span></button>
     </div>
     <div class="result">
       <span id="status" role="status">Показано 102 з 102</span>
@@ -2161,7 +2191,6 @@ body:has(dialog[open]){overflow:hidden}
   <p>Неофіційний каталог, не пов’язаний із Wētā FX. Перелік узято зі <a href="https://www.wetafx.co.nz/research-and-tech/key-publications">сторінки публікацій Wētā FX</a>. Права на статті й відео належать їхнім авторам і видавцям.</p>
   <p>На цьому сайті зберігаються лише PDF із ліцензією Creative Commons. Решта відкривається з першоджерела. Короткі описи написано для каталогу, це не анотації авторів.</p>
 </div></footer>
-<button type="button" id="top" aria-label="На початок" title="На початок" hidden><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></button>
 <dialog id="viewer" aria-labelledby="video-title">
   <div class="dialog-head">
     <h2 lang="en" id="video-title"></h2>
@@ -2171,6 +2200,129 @@ body:has(dialog[open]){overflow:hidden}
 </dialog>
 <script>
 (() => {
+// Один годинник для хвилі, мініатюр і світлового сліду. У черзі є тільки
+// видимі сцени, які ще рухаються. Короткі відгуки інтерфейсу виконує браузер.
+function createMotion() {
+  const root = document.documentElement;
+  const toggle = document.querySelector('#wave-toggle');
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const viewer = document.querySelector('#viewer');
+  const scenes = new Map();
+  const active = new Set();
+  const effects = new Map();
+  let paused = false;
+  let request = 0;
+  try { paused = localStorage.getItem('wetafx-paused') === '1'; } catch {}
+
+  function enabled() {
+    return !paused && !reduced.matches && !document.hidden;
+  }
+
+  function schedule() {
+    if (request || !active.size || !enabled() || viewer.open) return;
+    request = requestAnimationFrame(tick);
+  }
+
+  function tick(now) {
+    request = 0;
+    if (!enabled() || viewer.open) return;
+    for (const scene of active) {
+      const dt = now - scene.last;
+      if (dt < scene.interval - 1) continue;
+      scene.last = now;
+      if (!scene.draw(Math.min(dt, 64))) active.delete(scene);
+    }
+    schedule();
+  }
+
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      const scene = scenes.get(entry.target);
+      const visible = entry.isIntersecting && entry.intersectionRect.height > 0;
+      if (visible === scene.visible) continue;
+      scene.visible = visible;
+      if (visible) {
+        scene.enter?.(entry.boundingClientRect);
+        scene.wake();
+      } else {
+        active.delete(scene);
+        scene.leave?.();
+        stop(entry.target);
+      }
+    }
+  }, {threshold: [0, .001]});
+
+  // draw(0) створює нерухомий кадр. Повернення false присипляє сцену
+  // до наступного виклику wake (наприклад, дотику, зміни теми чи розміру).
+  function watch(element, {draw, enter, leave, fps = 30}) {
+    const scene = {draw, enter, leave, visible:false, interval:1000/fps, last:0, wake};
+    function wake() {
+      if (!scene.visible || document.hidden || viewer.open) return;
+      if (!enabled()) {
+        draw(0);
+        return;
+      }
+      if (!active.has(scene)) {
+        scene.last = performance.now() - scene.interval;
+        active.add(scene);
+      }
+      schedule();
+    }
+    scenes.set(element, scene);
+    observer.observe(element);
+    return wake;
+  }
+
+  function stop(element) {
+    effects.get(element)?.cancel();
+    effects.delete(element);
+  }
+
+  function play(element, frames, duration = 320, easing = 'cubic-bezier(.18,.78,.26,1)') {
+    if (!element?.animate || !enabled()) return;
+    stop(element);
+    const animation = element.animate(frames, {duration, easing});
+    effects.set(element, animation);
+    animation.onfinish = animation.oncancel = () => {
+      if (effects.get(element) === animation) effects.delete(element);
+    };
+  }
+
+  function sync() {
+    const off = paused || reduced.matches;
+    const label = reduced.matches ? 'Анімацію вимкнено в налаштуваннях системи' :
+      (paused ? 'Відновити анімацію на сторінці' : 'Призупинити анімацію на сторінці');
+    root.classList.toggle('motion-off', off);
+    toggle.title = label;
+    toggle.setAttribute('aria-label', label);
+    toggle.setAttribute('aria-disabled', String(reduced.matches));
+    toggle.querySelector('span').textContent = reduced.matches ? 'Без руху' : paused ? 'Відновити' : 'Пауза';
+    toggle.querySelector('use').setAttribute('href', off ? '#i-run' : '#i-pause');
+
+    cancelAnimationFrame(request);
+    request = 0;
+    active.clear();
+    if (!enabled() || viewer.open) {
+      for (const element of effects.keys()) stop(element);
+    }
+    if (!document.hidden && !viewer.open) {
+      for (const scene of scenes.values()) if (scene.visible) scene.wake();
+    }
+  }
+
+  toggle.addEventListener('click', () => {
+    if (reduced.matches) return;
+    paused = !paused;
+    try { localStorage.setItem('wetafx-paused', paused ? '1' : '0'); } catch {}
+    sync();
+  });
+  reduced.addEventListener('change', sync);
+  document.addEventListener('visibilitychange', sync);
+  sync();
+  return {enabled, watch, play, stop, sync, playing: element => effects.has(element)};
+}
+
+function initCatalog(motion) {
   const one = selector => document.querySelector(selector);
   const all = selector => Array.from(document.querySelectorAll(selector));
   const pressed = button => button.getAttribute('aria-pressed') === 'true';
@@ -2183,13 +2335,15 @@ body:has(dialog[open]){overflow:hidden}
   };
   const themeButtons = all('button[data-theme]');
   const preference = matchMedia('(prefers-color-scheme: dark)');
+  let themeTimer;
   function setTheme(mode) {
     // Без цього перемикання анімує понад тисячу елементів одразу.
     document.documentElement.classList.add('theme-switch');
     document.documentElement.dataset.theme = mode;
     themeButtons.forEach(b => press(b, b.dataset.theme === mode));
     getComputedStyle(document.body).color;
-    setTimeout(() => document.documentElement.classList.remove('theme-switch'), 50);
+    clearTimeout(themeTimer);
+    themeTimer = setTimeout(() => document.documentElement.classList.remove('theme-switch'), 50);
   }
   function syncTheme() {
     const choice = read('theme');
@@ -2199,6 +2353,7 @@ body:has(dialog[open]){overflow:hidden}
   themeButtons.forEach(b => b.addEventListener('click', () => {
     setTheme(b.dataset.theme);
     write('theme', b.dataset.theme);
+    motion.play(b.querySelector('svg'), {transform:['rotate(-50deg) scale(.7)', 'rotate(8deg) scale(1.12)', 'none']}, 420);
   }));
   syncTheme();
   preference.addEventListener('change', syncTheme);
@@ -2247,6 +2402,43 @@ body:has(dialog[open]){overflow:hidden}
   papers.forEach(mark);
   one('#saved-count').textContent = saved.size;
 
+  // Вимірюємо положення до і після синхронної зміни результатів. Жоден
+  // обробник завершення анімації не змінює фільтрів або порядку карток.
+  function positions() {
+    const result = new Map();
+    for (const p of main.querySelectorAll('.paper:not([hidden])')) {
+      const rect = p.getBoundingClientRect();
+      if (rect.top >= innerHeight || result.size >= 12) break;
+      if (rect.bottom > 0) result.set(p, rect);
+    }
+    return result;
+  }
+
+  function reflow(change) {
+    if (!motion.enabled()) return change();
+    const before = positions();
+    for (const p of before.keys()) motion.stop(p);
+    change();
+    const after = positions();
+    for (const [p, rect] of after) {
+      const old = before.get(p);
+      const dx = old ? old.left - rect.left : 0;
+      const dy = old ? old.top - rect.top : 14;
+      const resized = old && Math.abs(old.width - rect.width) > 2;
+      if (!dx && !dy && !resized) continue;
+      // При великому стрибку зберігаємо напрямок, але не перекриваємо сусідів.
+      const scale = Math.max(1, Math.abs(dx) / 16, Math.abs(dy) / 20);
+      const start = 'translate(' + dx / scale + 'px,' + dy / scale + 'px) scale(' + (resized ? .976 : .993) + ')';
+      motion.play(p, {transform:[start, 'none']}, 350);
+    }
+  }
+
+  function counter(element, value) {
+    if (element.textContent === String(value)) return;
+    element.textContent = value;
+    motion.play(element, {transform:['translateY(4px)', 'translateY(-1px)', 'none']}, 270);
+  }
+
   let byYear = false;
   function regroup(value) {
     if (byYear === value) return;
@@ -2286,7 +2478,7 @@ body:has(dialog[open]){overflow:hidden}
       for (const row of group.querySelectorAll('.yr')) row.hidden = !row.querySelector('.paper:not([hidden])');
     }
     for (const select of [topic, year]) select.parentNode.classList.toggle('active', !!select.value);
-    one('#status').textContent = 'Показано ' + count + ' з ' + papers.length;
+    counter(one('#status'), 'Показано ' + count + ' з ' + papers.length);
     one('.applied').hidden = !(words.length || topic.value || year.value || bookmarks || clips);
     savedChip.hidden = !bookmarks;
     savedOnly.title = bookmarks ? 'Вимкнути фільтр збережених' : 'Показати збережені';
@@ -2299,8 +2491,10 @@ body:has(dialog[open]){overflow:hidden}
   const catalog = one('#catalog');
   function filter() {
     const scrolled = catalog.getBoundingClientRect().top < 0;
-    apply();
-    if (scrolled) window.scrollTo(0, window.scrollY + catalog.getBoundingClientRect().top);
+    reflow(() => {
+      apply();
+      if (scrolled) window.scrollTo(0, window.scrollY + catalog.getBoundingClientRect().top);
+    });
   }
   function reset() {
     topic.value = year.value = query.value = '';
@@ -2314,25 +2508,37 @@ body:has(dialog[open]){overflow:hidden}
     all('[data-layout]').forEach(b => press(b, b.dataset.layout === value));
   }
   for (const b of all('[data-layout]')) b.addEventListener('click', () => {
-    layout(b.dataset.layout);
+    if (pressed(b)) return;
+    reflow(() => layout(b.dataset.layout));
+    motion.play(b.querySelector('svg'), {transform:['scale(.75)', 'scale(1.12)', 'none']});
     write('layout', b.dataset.layout);
   });
   for (const b of all('#view button')) b.addEventListener('click', () => {
-    regroup(b.dataset.group === 'year');
-    apply();
+    if (pressed(b)) return;
+    const previous = one('#view [aria-pressed=true]').getBoundingClientRect();
+    reflow(() => {
+      regroup(b.dataset.group === 'year');
+      apply();
+    });
+    const current = b.getBoundingClientRect();
+    const origin = 'translateX(' + (previous.left - current.left) + 'px) scaleX(' + previous.width / current.width + ')';
+    motion.play(b.querySelector('.rail'), {transform:[origin,'none']});
   });
   for (const field of [query, topic, year]) field.addEventListener('input', filter);
   one('#reset').addEventListener('click', reset);
   one('#show-all').addEventListener('click', reset);
   video.addEventListener('click', () => {
     press(video, !pressed(video));
+    motion.play(video.querySelector('svg'), {transform:['scale(.76)', 'scale(1.13)', 'none']});
     filter();
   });
   savedOnly.addEventListener('click', () => {
     press(savedOnly, !pressed(savedOnly));
-    apply();
-    catalog.focus({preventScroll:true});
-    window.scrollTo(0, window.scrollY + catalog.getBoundingClientRect().top);
+    reflow(() => {
+      apply();
+      catalog.focus({preventScroll:true});
+      window.scrollTo(0, window.scrollY + catalog.getBoundingClientRect().top);
+    });
   });
   savedChip.addEventListener('click', () => {
     press(savedOnly, false);
@@ -2354,11 +2560,12 @@ body:has(dialog[open]){overflow:hidden}
       else saved.add(id);
       write('saved', [...saved].join(','));
       mark(paper);
-      one('#saved-count').textContent = saved.size;
+      counter(one('#saved-count'), saved.size);
+      motion.play(b.querySelector('svg'), {transform:['scale(.68) translateY(3px)', 'scale(1.23) translateY(-1px)', 'none']}, 360);
       if (pressed(savedOnly)) {
         const list = all('.paper:not([hidden]) .save');
         const pos = list.indexOf(b);
-        apply();
+        reflow(apply);
         (list[pos + 1] || list[pos - 1] || one('#show-all')).focus();
       }
     } else if (b.dataset.video) {
@@ -2367,13 +2574,17 @@ body:has(dialog[open]){overflow:hidden}
       one('#video-title').textContent = title;
       frame.title = 'Відео до публікації ' + title;
       frame.allow = 'fullscreen; picture-in-picture; encrypted-media';
-      frame.allowFullscreen = true;
       frame.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.video;
       player.replaceChildren(frame);
       viewer.showModal();
+      motion.sync();
+      motion.play(viewer, {transform:['translateY(10px) scale(.97)', 'none']}, 260);
     }
   });
-  viewer.addEventListener('close', () => player.replaceChildren());
+  viewer.addEventListener('close', () => {
+    if (!viewer.open) player.replaceChildren();
+    motion.sync();
+  });
   viewer.addEventListener('click', e => {
     if (e.target === viewer || e.target.closest('button')) viewer.close();
   });
@@ -2391,26 +2602,24 @@ body:has(dialog[open]){overflow:hidden}
     window.scrollTo(0, 0);
     savedOnly.focus({preventScroll:true});
   });
-  const observer = new IntersectionObserver(([entry]) => {
-    const past = entry.boundingClientRect.bottom < 1;
-    bar.classList.toggle('pinned', past);
-    topButton.hidden = !past;
-  });
-  observer.observe(one('.intro'));
-})();
+  const placeholder = query.placeholder;
+  const dock = new IntersectionObserver(([entry]) => {
+    const docked = entry.boundingClientRect.bottom <= 80;
+    bar.classList.toggle('docked', docked);
+    topButton.hidden = !docked;
+    query.placeholder = docked ? 'Пошук у каталозі' : placeholder;
+  }, {rootMargin:'-80px 0px 0px'});
+  dock.observe(one('.intro'));
+}
 
-</script>
-<script>
-/* Original drawing. The cross-sections follow the swell, curl and falling lip.
-   Static droplets are rasterised once. Only the surface spray moves. */
-(() => {
+// Стала частина хвилі складається з поперечних зрізів. Їхні точки
+// розраховуємо один раз для кожного розміру та палітри.
+function initWave(motion) {
   const canvas = document.getElementById('wave');
   const ctx = canvas.getContext('2d');
   if (!ctx) return;
-  const button = document.getElementById('wave-toggle');
-  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  const background = document.createElement('canvas');
-  const ink = background.getContext('2d');
+  const cache = [];
+  let background;
   const {sin, cos, pow, PI} = Math;
   let seed;
   const rand = () => (seed = Math.imul(1664525, seed) + 1013904223 >>> 0) / 4294967296;
@@ -2448,15 +2657,12 @@ body:has(dialog[open]){overflow:hidden}
       [tip, edge, tip+9, edge+29, tip+36, edge+32, tip+39, edge+16]
     ];
   }
-  function draw() {
-    const rect = canvas.getBoundingClientRect();
-    if (!rect.width || !rect.height) return;
-    dark = Number(document.documentElement.dataset.theme === 'dark');
-    const pixelRatio = Math.min(devicePixelRatio, 2);
-    width = Math.min(2500, Math.round(rect.width*pixelRatio));
-    height = Math.round(rect.height*pixelRatio);
-    canvas.width = background.width = width;
-    canvas.height = background.height = height;
+  function rasterize() {
+    background = document.createElement('canvas');
+    cache[dark] = background;
+    background.width = width;
+    background.height = height;
+    const ink = background.getContext('2d');
     ink.setTransform(width/900, 0, 0, height/410, 0, 0);
     seed = 11706;
     spray.length = 0;
@@ -2521,46 +2727,571 @@ body:has(dialog[open]){overflow:hidden}
       const y=347 + 12*sin(2.2+x/79)+10*cos(x/56)+scatter()*(20+12*rand());
       dot(ink,x,y,size,rand()*.56*clamp(x/250),1+Math.floor(rand()*4));
     }
-    paint();
   }
 
-  let paused = reduced.matches, visible = false, request = 0, elapsed = 0, last = 0;
-  function paint() {
+  const streams = Array.from({length:12}, (_, i) => section(.06 + i*.064));
+  const ripples = [];
+  let time = 0, drift = 0, dirty = true;
+  let lastX = -1000, lastY = -1000;
+  const pointer = {x:0, y:0, power:0};
+
+  // Подія не перехоплює прокручування. Дотик породжує кільце й краплі,
+  // а струмені змінюють напрямок поблизу вказівника.
+  function disturb(event) {
+    if (!motion.enabled() || !event.isPrimary) return;
+    const box = canvas.getBoundingClientRect();
+    const x = (event.clientX-box.left)*900/box.width;
+    const y = (event.clientY-box.top)*410/box.height;
+    pointer.x=x;
+    pointer.y=y;
+    pointer.power=1;
+    const press = event.type === 'pointerdown';
+    if (!press && Math.hypot(x-lastX, y-lastY) < 38) return;
+    lastX=x;
+    lastY=y;
+    if (ripples.length >= 6) ripples.shift();
+    const power = press ? 1 : .54;
+    const drops = [];
+    for (let n=press ? 54 : 18; n>0; n--) {
+      drops.push({dx:scatter()*124, dy:54+rand()*187, r:1+rand()*2.8});
+    }
+    ripples.push({x,y,power,start:time,drops});
+  }
+  canvas.addEventListener('pointerdown', disturb, {passive:true});
+  canvas.addEventListener('pointermove', disturb, {passive:true});
+
+  function currents() {
+    for (const [i, curve] of streams.entries()) {
+      // Кожна доріжка має власну швидкість і піднімається до гребеня.
+      for (let j=0; j<48; j++) {
+        const u = (j/48 + time*(.14+.025*sin(i)) + i*.127) % 1;
+        const pos = u<.5 ? 2*u : 1+(u-.5)*4;
+        const index = Math.floor(pos);
+        const [x1,y1,x2,y2,x3,y3,x4,y4] = curve[index];
+        let x = bezier(x1,x2,x3,x4,pos-index);
+        let y = bezier(y1,y2,y3,y4,pos-index) + 4*sin(u*24+i*5+time*3);
+        const dx = x-pointer.x, dy = y-pointer.y;
+        const push = pointer.power*clamp(1-(dx*dx+dy*dy)/15000);
+        x += dx*push*.8;
+        y += (dy*.7-26)*push;
+        dot(ctx, x, y, 1.3+(j%4)*.46, .84*sin(u*PI), j%3 ? 6 : 3);
+      }
+    }
+    for (let i=ripples.length-1; i>=0; i--) {
+      const {x,y,power,start,drops} = ripples[i];
+      const t = (time-start)/.88;
+      if (t >= 1) { ripples.splice(i,1); continue; }
+      for (let j=0; j<2; j++) {
+        const radius = power*(5+124*(1-(1-t)**2))*(1-j*.26);
+        ctx.beginPath();
+        ctx.ellipse(x, y, radius, radius*.43, -.12, 0, 2*PI);
+        ctx.globalAlpha = power*(1-t)**1.6;
+        ctx.lineWidth = 2.3-j*.7;
+        ctx.strokeStyle = palette[dark][j ? 5 : 2];
+        ctx.stroke();
+      }
+      for (const [j,d] of drops.entries()) {
+        dot(ctx, x+d.dx*power*t, y+power*t*(234*t-d.dy), d.r*power, (1-t)**1.3, j%3 ? 3 : 6);
+      }
+    }
+  }
+
+  function paint(dt) {
+    if (dirty) {
+      const scale = Math.min(devicePixelRatio, 2);
+      const w = Math.min(2500, Math.round(canvas.clientWidth*scale));
+      const h = Math.round(canvas.clientHeight*scale);
+      if (!w || !h) return false;
+      if (width !== w || height !== h) {
+        canvas.width = width = w;
+        canvas.height = height = h;
+        cache.length = 0;
+      }
+      dark = Number(document.documentElement.dataset.theme === 'dark');
+      background = cache[dark];
+      if (!background) rasterize();
+      dirty = false;
+    }
+    time += dt/1000;
+    pointer.power *= Math.exp(-dt/390);
+    drift += (clamp(scrollY/460)*12-drift)*(1-Math.exp(-dt/120));
     ctx.setTransform(1,0,0,1,0,0);
     ctx.clearRect(0,0,width,height);
     ctx.globalAlpha=1;
-    ctx.drawImage(background,0,0);
-    ctx.setTransform(width/900,0,0,height/410,0,0);
-    for(const p of spray) {
-      const t=(p.t+elapsed*(.0002+p.size*.00006))%1;
-      dot(ctx,p.x+t*p.dx,p.y-t*p.dy+t*t*252,p.size*1.22,p.a*sin(t*PI),p.color);
+    const dy=drift+2.2*sin(time*1.45);
+    ctx.setTransform(width/900, 0, 0, height/410, 0, dy*height/410);
+    ctx.drawImage(background,0,0,900,410);
+    for (const p of spray) {
+      const t=(p.t+time*(.28+p.size*.08))%1;
+      dot(ctx,p.x+t*p.dx,p.y-t*p.dy+t*t*252,p.size*1.35,p.a*sin(t*PI),p.color);
     }
+    currents();
+    return true;
   }
-  function tick(now) {
-    if(now-last>=1000/25){
-      elapsed += Math.min(80,now-last);
-      last=now;
-      paint();
-    }
-    request=requestAnimationFrame(tick);
+  const wake = motion.watch(canvas, {draw:paint, leave() {
+    pointer.power = 0;
+    ripples.length = 0;
+  }});
+  function refresh() {
+    dirty = true;
+    wake();
   }
-  function sync() {
-    cancelAnimationFrame(request);
-    const label=paused?'Увімкнути рух хвилі':'Призупинити рух хвилі';
-    button.setAttribute('aria-label',label);
-    button.title=label;
-    button.querySelector('use').setAttribute('href',paused?'#i-run':'#i-pause');
-    if(visible && !paused && !document.hidden) request=requestAnimationFrame(tick);
-  }
-  button.addEventListener('click',()=>{paused=!paused; sync()});
-  reduced.addEventListener('change',()=>{paused=reduced.matches; sync()});
-  document.addEventListener('visibilitychange',sync);
-  new IntersectionObserver(([entry])=>{visible=entry.isIntersecting; sync()}).observe(canvas);
-  new ResizeObserver(draw).observe(canvas);
-  new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
-  sync();
-})();
+  new ResizeObserver(refresh).observe(canvas);
+  new MutationObserver(refresh).observe(document.documentElement, {attributes:true, attributeFilter:['data-theme']});
+}
 
+// Усі мініатюри малюються в координатах 160 × 68. Номер роботи задає
+// вихідну фазу, кількість ліній і форму окремих кривих.
+function diagram(ctx, key, id) {
+  const {sin, cos, PI} = Math;
+  const tau = PI * 2;
+  const seed = id * 1.618;
+  const fract = x => x - Math.floor(x);
+
+  function line(points, opacity = 1, width = 1.6) {
+    ctx.globalAlpha = opacity;
+    ctx.lineWidth = width;
+    ctx.beginPath();
+    ctx.moveTo(points[0], points[1]);
+    for (let n=2; n<points.length; n+=2) ctx.lineTo(points[n], points[n+1]);
+    ctx.stroke();
+  }
+
+  function dot(x, y, r, opacity = 1) {
+    ctx.globalAlpha = opacity;
+    ctx.beginPath();
+    ctx.arc(x, y, r, 0, tau);
+    ctx.fill();
+  }
+
+  function ring(x, y, rx, ry, opacity = 1, angle = 0) {
+    ctx.globalAlpha = opacity;
+    ctx.lineWidth = 1.55;
+    ctx.beginPath();
+    ctx.ellipse(x, y, rx, ry, angle, 0, tau);
+    ctx.stroke();
+  }
+
+  function water(t) {
+    for (let j=0; j<6; j++) {
+      const points = [];
+      for (let x=0; x<=160; x+=3) {
+        const y = 25 + 5*j + sin(x*.07-t*2.4+j*.38)*8 + 4*cos(.1*x+t*1.6+seed);
+        points.push(x, y);
+      }
+      line(points, .92-.11*j);
+      const tip = 2*Math.floor(52*fract(t*.19+j*.27));
+      dot(points[tip], points[tip+1], 2.4, .9);
+    }
+    for (let i=0; i<9; i++) {
+      const age = fract(.34*t+i*.379);
+      dot(22+i*14+cos(t+i)*4, 26-20*age, 2.3-i%3*.62, .73*sin(age*PI));
+    }
+  }
+
+  function bubbles(t) {
+    for (const [x,y,r] of [[83,33,23],[42,46,10],[120,18,7]]) {
+      const a = .64*sin(t+x);
+      const h = y+sin(t*1.5+r)*5;
+      ring(x, h, r, r);
+      for (let j=0; j<3; j++) {
+        const minor = r*Math.abs(sin(t+j*PI/3));
+        ring(x, h, r, minor, .58, a);
+      }
+      ring(x, h, r*.42, r, .66, a);
+    }
+    for (let j=0; j<11; j++) {
+      const age = fract(j*.917+t*.28);
+      ring(25+j*11+sin(t*2+j)*4, 65-age*60, 2.6, 2.6, .74*sin(age*PI));
+    }
+  }
+
+  function burst(t) {
+    for (let i=0; i<46; i++) {
+      const a = i*2.4;
+      const phase = fract(t*.72+i*.023);
+      const x = 64*cos(a), y = 31*sin(a);
+      const d = Math.sqrt(phase);
+      const l = d*(.64+.26*sin(i*29));
+      line([80+l*x,34+l*y,80+d*x,34+d*y], (1-phase)*.86);
+      dot(80+d*x, 34+d*y, i%3 ? 1.8 : 2.9, 1-phase);
+    }
+    ring(80,34,14+6*sin(t*4),10+3*sin(t*4),.84);
+  }
+
+  function fire(t) {
+    for (let i=0; i<13; i++) {
+      const points = [];
+      const height = 26+14*cos(i*.86)+13*sin(t*3+i*.36);
+      for (let j=0; j<=20; j++) {
+        const u = j/20;
+        const x = 80+(i-6)*7*(1-.7*u) + (4+12*u)*sin(6*u-3*t+i*.3);
+        points.push(x, 59-height*u-7*u*sin(t+i*.5));
+      }
+      line(points, .48+.32*cos(i), 1.85);
+    }
+    for (let i=0; i<28; i++) {
+      const age = fract(t*(.32+.24*(i%3))+i*.611);
+      dot(77+54*cos(i*11)+10*sin(age*6+i), 63-age*59, 1.1+(i%3)*.73, 1-age);
+    }
+  }
+
+  function cloth(t) {
+    const columns = [];
+    for (let i=0; i<=7; i++) {
+      const row = [];
+      for (let j=0; j<=24; j++) {
+        const x = 10+j*5.55 + i*1.6 + 4*sin(t+j*.28+i*.6);
+        const y = 16+5.2*i + 11*sin(j*.32+i*.35-t*1.7) + 3*cos(seed+j*.55+t);
+        row.push(x,y);
+        if (!(j%2)) {
+          columns[j] ??= [];
+          columns[j].push(x,y);
+        }
+      }
+      line(row, .78);
+    }
+    for (const col of columns) if (col) line(col,.36,1.2);
+  }
+
+  function branches(t) {
+    // Кожна гілка успадковує нахил стовбура, тонші гнуться сильніше.
+    function twig(x, y, a, depth) {
+      const angle = a + .12*sin(t*2.1 + depth*.73 + x*.02);
+      const l = 4+depth*3;
+      const endX = x+l*sin(angle), endY = y-l*cos(angle);
+      line([x,y,endX,endY], .5+depth*.11, .8+depth*.46);
+      if (!depth) return dot(endX,endY,1.8);
+      twig(endX, endY, angle-.58, depth-1);
+      twig(endX, endY, angle+.58, depth-1);
+    }
+    twig(80,63,0,4);
+    twig(30,63,-.17,3);
+    twig(130,63,.13,3);
+  }
+
+  function face(t) {
+    // Поворот голови, рух брів, кліпання й усмішка на сітці обличчя.
+    const yaw = 7*sin(t*.94);
+    const smile = 3.4*cos(t*2);
+    const blink = 1-Math.pow(Math.max(0,cos(t*2.1)),120);
+    ctx.save();
+    ctx.translate(80,34);
+    ctx.rotate(.1*sin(t*1.4));
+    for (let i=-2; i<=2; i++) {
+      const a=10.5*i;
+      line([a*.42,-29, a,-19, a*1.04,3, a*.8,17, a*.36+yaw*.6,28, yaw*.68,30],
+        Math.abs(i)===2 ? .9 : .28);
+    }
+    line([-21,-19, -10,-29, 10,-29, 21,-19, yaw,-13,-21,-19, -22,3,yaw,11,22,3,21,-19],.36);
+    line([-22,3, yaw-10,16, -16,17, yaw,22,16,17,yaw+10,16,22,3],.37);
+    ctx.translate(yaw*.8,0);
+    line([0,-7,3,6,-2,7],.7);
+    for (const s of [-1,1]) {
+      line([s*5,-9, s*10,-12+smile*.4, s*15,-9],.84,2);
+      line([s*6,-3, s*10,-3-blink*2, s*14,-3],1,2.2);
+      dot(s*10,-2,2*blink);
+    }
+    line([-9,14-smile,0,16,9,14-smile],1,2.1);
+    for (const x of [-1,1]) {
+      line([x*22,-4,x*46,-19,x*67,-19],.36);
+      dot(x*46,-19,2.4);
+    }
+    ctx.restore();
+  }
+
+  function motion(t) {
+    // Ланцюжки суглобів фіксованої довжини. Бліді фази показують траєкторію.
+    function limb(x, y, a, b, len, alpha) {
+      const jx=x+len*sin(a), jy=y+len*cos(a);
+      const endX=jx+len*sin(b), endY=jy+len*cos(b);
+      line([x,y,jx,jy,endX,endY],alpha,2);
+      dot(jx,jy,2.6,alpha);
+      dot(endX,endY,2,alpha);
+    }
+    for (let i=3; i>=0; i--) {
+      const phase = 4.4*t-i*.7;
+      const alpha = i ? .43-i*.107 : .98;
+      const x = 106-i*20;
+      const y = 35+2*cos(phase*2);
+      line([x,y,x+5,y-17],alpha,2.4);
+      ring(x+7,y-23,4.8,5.2,alpha);
+      dot(x,y,3,alpha);
+      for (const sign of [-1,1]) {
+        const a=.7*sign*sin(phase);
+        limb(x,y,a+.44,a-.58-.41*sign*cos(phase),13,alpha);
+        limb(x+5,y-16,-a-.48,-a+.91,10.8,alpha);
+      }
+    }
+  }
+
+  function render(t) {
+    const y = 28+9*sin(1.64*t);
+    line([74,6,42,59,107,59,74,6], .92, 1.9);
+    const x = 74-(y-6)*32/53;
+    line([4,y+9,x,y,92,35],1,2);
+    for (let i=0; i<7; i++) {
+      const tip = 12+6*i+sin(t+i*.11)*10;
+      const u=fract(t*.65-i*.08);
+      line([92,35,157,tip],.9-i*.09);
+      dot(92+u*65,35+(tip-35)*u,2.1,sin(u*PI));
+    }
+    const u=fract(t*.65);
+    dot(4+(x-4)*u, y+9-9*u, 3);
+  }
+
+  function optics(t) {
+    const focus = 108 + 21*sin(t*1.45);
+    ring(65,34,12,30);
+    ring(65,34,5,30,.4);
+    for (let i=-3; i<=3; i++) {
+      const v = i*7;
+      const end = 34-v*(151-focus)/(focus-65);
+      line([5,34+v,65,34+v,focus,34,151,end],.6);
+      const x = 5+146*fract(t*.45+i*.11);
+      dot(x,x<65 ? 34+v : 34+v*(focus-x)/(focus-65),2.2);
+    }
+    dot(focus,34,3);
+  }
+
+  function lightPaths(t) {
+    line([8,6,152,6,152,62,8,62],.35);
+    ring(72,44,18,18,.76);
+    const x = 63+35*cos(t);
+    const y = 31-8*sin(t);
+    const paths = [10,6, x,62, x+22,6, 152,y, 106,62, 72,26];
+    line(paths,.87);
+    for (let i=0; i<10; i+=2) {
+      const u = fract(t*.8-i*.13);
+      dot(paths[i]+u*(paths[i+2]-paths[i]),paths[i+1]+u*(paths[i+3]-paths[i+1]),2.35);
+      dot(paths[i],paths[i+1],2.8,.6);
+    }
+  }
+
+  function material(t) {
+    for (let j=0; j<3; j++) {
+      const phase = t*1.7+j*tau/3;
+      for (let i=0; i<5; i++) {
+        const row = [];
+        for (let x=0; x<162; x+=3) {
+          const y = 30+i*2.2 + 15*sin(x*.064+phase+i*.1) + 4*cos(t+x*.13+seed);
+          row.push(x,y);
+        }
+        line(row, .48+.33*sin(phase+i*.13),1.4);
+      }
+    }
+  }
+
+  function image(t) {
+    const scan = fract(t*.21)*19;
+    for (let j=0; j<18; j++) for (let i=0; i<8; i++) {
+      const peak = 5+Math.round(3*sin(seed));
+      const y = Math.min(4+Math.abs(j-13)*.65,2+Math.abs(j-peak)*.66);
+      const sun = (j-13-2*cos(seed))**2+(i-1.6)**2<2;
+      const x = 12+j*7.6;
+      const lit = Math.max(0,1-Math.abs(scan-j)/3);
+      ctx.globalAlpha = Math.min(1,.1+lit*.57+(sun ? .77 : i>=y ? .61-.05*i : 0));
+      ctx.fillRect(x,6+i*7.1,5.9,5.8);
+    }
+    line([11+scan*7.6,3,11+scan*7.6,65],.81,1.8);
+  }
+
+  function infra(t) {
+    for (let a=0; a<4; a++) {
+      const x=20+40*a;
+      const y=b=>[34,13+21*b,13+21*b,34][a]+3*sin(t*2+a+b);
+      for (let b=0; b<(a===0 || a===3 ? 1 : 3); b++) {
+        dot(x,y(b),4);
+        if (a===3) continue;
+        for (let c=0; c<(a===2 ? 1 : 3); c++) {
+          const end = (a===2 ? 34 : 13+21*c)+3*sin(t*2+a+1+c);
+          line([x,y(b),x+40,end],.37);
+          const u=fract(t*.74+b*.32+c*.16);
+          dot(x+40*u, y(b)+(end-y(b))*u, 2, sin(PI*u));
+        }
+      }
+    }
+  }
+
+  function math(t) {
+    const n = 2+id%3;
+    for (let k=0; k<4; k++) {
+      const row = [];
+      const phase = .72*t+k*.23;
+      for (let i=0; i<=120; i++) {
+        const a=i*tau/120;
+        row.push(80+62*sin(a*n+phase),34+27*sin(a*(n+1)));
+      }
+      line(row, .87-k*.19,1.42);
+      const a=.9*t;
+      dot(80+62*sin(a*n+phase),34+27*sin(a*(n+1)),3,.88);
+    }
+  }
+
+  if ([1,16,19,25,33,51].includes(id)) return bubbles;
+  if ([4,34].includes(id)) return burst;
+  if ([10,53].includes(id)) return branches;
+  if ([8,22,52].includes(id)) return material;
+  if ([6,35,83].includes(id)) return image;
+  if ([3,30,42,63,66,70].includes(id)) return optics;
+  if ([24,27,29,36,37,43,49,50,86].includes(id)) return lightPaths;
+  return {water, fire, cloth, face, motion, render, material, image, infra, math}[key];
+}
+
+function initScenes(motion) {
+  const main = document.querySelector('#main');
+  const scale = Math.min(2, devicePixelRatio);
+  const redraw = new Map();
+  const resize = new ResizeObserver(entries => {
+    for (const {target} of entries) redraw.get(target)();
+  });
+  new MutationObserver(() => {
+    for (const refresh of redraw.values()) refresh();
+  }).observe(document.documentElement, {attributes:true, attributeFilter:['data-theme']});
+
+  // Не виділяємо буфер до першої появи. Розділ рухається безперервно,
+  // картка після імпульсу сповільнюється і переходить у стан спокою.
+  function illustration(canvas, key, id, engaged) {
+    let elapsed = id*.73, pulse = 0, dirty = true;
+    let ctx, draw;
+    const wake = motion.watch(canvas, {
+      enter() { pulse = 1; },
+      draw(dt) {
+        if (dirty) {
+          const w = Math.round(canvas.clientWidth*scale);
+          const h = Math.round(canvas.clientHeight*scale);
+          if (!w || !h) return false;
+          canvas.width = w;
+          canvas.height = h;
+          ctx = canvas.getContext('2d');
+          if (!ctx) return false;
+          const zoom = Math.min(w/160,h/68);
+          ctx.setTransform(zoom,0,0,zoom,(w-160*zoom)/2,(h-68*zoom)/2);
+          ctx.lineCap = ctx.lineJoin = 'round';
+          ctx.fillStyle = ctx.strokeStyle = getComputedStyle(canvas).color;
+          draw = diagram(ctx,key,id);
+          dirty = false;
+        }
+        const playing = !engaged || engaged();
+        pulse = Math.max(0,pulse-dt/2300);
+        elapsed += dt*.001*(playing ? 1 : pulse*1.7);
+        ctx.clearRect(-10,-10,180,88);
+        draw(elapsed);
+        return playing || pulse > 0;
+      }
+    });
+    redraw.set(canvas, () => { dirty = true; wake(); });
+    resize.observe(canvas);
+    return () => { pulse = 1; wake(); };
+  }
+
+  function makeCanvas(name) {
+    const canvas = document.createElement('canvas');
+    canvas.className = name;
+    canvas.width = canvas.height = 1;
+    canvas.setAttribute('aria-hidden', 'true');
+    return canvas;
+  }
+
+  for (const group of main.children) {
+    const art = makeCanvas('trace');
+    const head = group.querySelector('h2');
+    head.append(art);
+    illustration(art,group.id,0);
+  }
+
+  // Одна світлова пляма на весь каталог. Координати рахуємо лише
+  // в активній картці, позицію змінюємо через transform.
+  const glow = document.createElement('span');
+  glow.className = 'glow';
+  glow.setAttribute('aria-hidden','true');
+  const spot = document.createElement('span');
+  glow.append(spot);
+
+  for (const paper of main.querySelectorAll('.paper')) {
+    const art = makeCanvas('vignette');
+    const fallback = paper.querySelector('svg.vignette');
+    if (fallback) fallback.replaceWith(art);
+    else paper.querySelector('.save').before(art);
+    let hovered = false, focused = false, seen = false;
+    let x = 0, y = 0, tx = 0, ty = 0, flash = 0;
+    const engage = illustration(art,paper.dataset.topic,Number(paper.dataset.id),() => hovered || focused);
+    const wake = motion.watch(paper, {
+      fps:60,
+      enter(rect) {
+        if (!seen && rect.top > innerHeight*.58 && !motion.playing(paper)) {
+          motion.play(paper, {transform:['translateY(-10px) scale(.992)','none']},420);
+        }
+        seen = true;
+      },
+      leave() {
+        hovered = focused = false;
+        if (glow.parentNode === paper) glow.remove();
+      },
+      draw(dt) {
+        if (glow.parentNode !== paper) return false;
+        if (!dt) {
+          glow.remove();
+          return false;
+        }
+        const f = 1-Math.exp(-dt/58);
+        x += (tx-x)*f;
+        y += (ty-y)*f;
+        if (!hovered && !focused) flash = Math.max(0,flash-dt);
+        if (!flash) {
+          glow.remove();
+          return false;
+        }
+        spot.style.transform = 'translate3d('+x+'px,'+y+'px,0)';
+        glow.style.opacity = Math.min(flash/310, 1);
+        return (!hovered && !focused) || Math.abs(x-tx)+Math.abs(y-ty) > .4;
+      }
+    });
+    function highlight(event) {
+      if (!motion.enabled()) return;
+      const box = paper.getBoundingClientRect();
+      tx = event ? event.clientX-box.left : box.width*.72;
+      ty = event ? event.clientY-box.top : 16;
+      if (glow.parentNode !== paper) {
+        paper.append(glow);
+        glow.style.opacity = 0;
+        x=tx;
+        y=ty;
+      }
+      flash = event?.pointerType === 'touch' ? 640 : 310;
+      wake();
+    }
+
+    paper.addEventListener('pointerenter', e => {
+      if (e.pointerType === 'touch' || !motion.enabled()) return;
+      hovered = true;
+      engage();
+      highlight(e);
+    });
+    paper.addEventListener('pointermove', e => {
+      if (hovered) highlight(e);
+    }, {passive:true});
+    paper.addEventListener('pointerleave', () => { hovered = false; wake(); });
+    paper.addEventListener('pointerdown', e => {
+      if (!motion.enabled()) return;
+      engage();
+      highlight(e);
+    }, {passive:true});
+    paper.addEventListener('focusin', e => {
+      if (!e.target.matches(':focus-visible') || !motion.enabled()) return;
+      focused = true;
+      engage();
+      highlight();
+    });
+    paper.addEventListener('focusout', () => { focused = false; wake(); });
+  }
+}
+
+const motion = createMotion();
+initCatalog(motion);
+initWave(motion);
+initScenes(motion);
+})();
 </script>
 </body>
 </html>

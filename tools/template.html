@@ -123,14 +123,15 @@
     <div class="simulation js">
       <canvas id="wave" aria-hidden="true"></canvas>
       <div class="annotation" aria-hidden="true"><span>01</span> Симуляція води</div>
-      <button type="button" id="wave-toggle" aria-label="Призупинити рух хвилі" title="Призупинити рух хвилі">
-        <svg class="icon" aria-hidden="true"><use href="#i-pause"/></svg>
-      </button>
     </div>
   </div>
 </div>
 <div id="catalog" tabindex="-1">
   <div class="bar js">
+    <button type="button" id="wave-toggle" aria-label="Призупинити анімацію на сторінці" title="Призупинити анімацію на сторінці">
+      <svg class="icon" aria-hidden="true"><use href="#i-pause"/></svg><span>Пауза</span>
+    </button>
+    <button type="button" id="top" aria-label="На початок" title="На початок" hidden><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></button>
     <div class="wrap filters" role="search" aria-label="Фільтри каталогу">
       <label class="search control">
         <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
@@ -152,8 +153,8 @@
   </div>
   <div class="wrap controls js">
     <div id="view" role="group" aria-label="Групування">
-      <button type="button" data-group="topic" aria-pressed="true">За напрямками</button>
-      <button type="button" data-group="year" aria-pressed="false">За роками</button>
+      <button type="button" data-group="topic" aria-pressed="true">За напрямками<span class="rail" aria-hidden="true"></span></button>
+      <button type="button" data-group="year" aria-pressed="false">За роками<span class="rail" aria-hidden="true"></span></button>
     </div>
     <div class="result">
       <span id="status" role="status">Показано {{N}} з {{N}}</span>
@@ -179,7 +180,6 @@
   <p>Неофіційний каталог, не пов’язаний із Wētā FX. Перелік узято зі <a href="{{SRC}}">сторінки публікацій Wētā FX</a>. Права на статті й відео належать їхнім авторам і видавцям.</p>
   <p>На цьому сайті зберігаються лише PDF із ліцензією Creative Commons. Решта відкривається з першоджерела. Короткі описи написано для каталогу, це не анотації авторів.</p>
 </div></footer>
-<button type="button" id="top" aria-label="На початок" title="На початок" hidden><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></button>
 <dialog id="viewer" aria-labelledby="video-title">
   <div class="dialog-head">
     <h2 lang="en" id="video-title"></h2>
@@ -188,10 +188,13 @@
   <div class="player"></div>
 </dialog>
 <script>
+(() => {
 {{JS}}
-</script>
-<script>
-{{ART}}
+const motion = createMotion();
+initCatalog(motion);
+initWave(motion);
+initScenes(motion);
+})();
 </script>
 </body>
 </html>

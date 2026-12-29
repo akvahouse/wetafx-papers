@@ -1,4 +1,4 @@
-(() => {
+function initCatalog(motion) {
   const one = selector => document.querySelector(selector);
   const all = selector => Array.from(document.querySelectorAll(selector));
   const pressed = button => button.getAttribute('aria-pressed') === 'true';
@@ -11,13 +11,15 @@
   };
   const themeButtons = all('button[data-theme]');
   const preference = matchMedia('(prefers-color-scheme: dark)');
+  let themeTimer;
   function setTheme(mode) {
     // Без цього перемикання анімує понад тисячу елементів одразу.
     document.documentElement.classList.add('theme-switch');
     document.documentElement.dataset.theme = mode;
     themeButtons.forEach(b => press(b, b.dataset.theme === mode));
     getComputedStyle(document.body).color;
-    setTimeout(() => document.documentElement.classList.remove('theme-switch'), 50);
+    clearTimeout(themeTimer);
+    themeTimer = setTimeout(() => document.documentElement.classList.remove('theme-switch'), 50);
   }
   function syncTheme() {
     const choice = read('theme');
@@ -27,6 +29,7 @@
   themeButtons.forEach(b => b.addEventListener('click', () => {
     setTheme(b.dataset.theme);
     write('theme', b.dataset.theme);
+    motion.play(b.querySelector('svg'), {transform:['rotate(-50deg) scale(.7)', 'rotate(8deg) scale(1.12)', 'none']}, 420);
   }));
   syncTheme();
   preference.addEventListener('change', syncTheme);
@@ -75,6 +78,43 @@
   papers.forEach(mark);
   one('#saved-count').textContent = saved.size;
 
+  // Вимірюємо положення до і після синхронної зміни результатів. Жоден
+  // обробник завершення анімації не змінює фільтрів або порядку карток.
+  function positions() {
+    const result = new Map();
+    for (const p of main.querySelectorAll('.paper:not([hidden])')) {
+      const rect = p.getBoundingClientRect();
+      if (rect.top >= innerHeight || result.size >= 12) break;
+      if (rect.bottom > 0) result.set(p, rect);
+    }
+    return result;
+  }
+
+  function reflow(change) {
+    if (!motion.enabled()) return change();
+    const before = positions();
+    for (const p of before.keys()) motion.stop(p);
+    change();
+    const after = positions();
+    for (const [p, rect] of after) {
+      const old = before.get(p);
+      const dx = old ? old.left - rect.left : 0;
+      const dy = old ? old.top - rect.top : 14;
+      const resized = old && Math.abs(old.width - rect.width) > 2;
+      if (!dx && !dy && !resized) continue;
+      // При великому стрибку зберігаємо напрямок, але не перекриваємо сусідів.
+      const scale = Math.max(1, Math.abs(dx) / 16, Math.abs(dy) / 20);
+      const start = 'translate(' + dx / scale + 'px,' + dy / scale + 'px) scale(' + (resized ? .976 : .993) + ')';
+      motion.play(p, {transform:[start, 'none']}, 350);
+    }
+  }
+
+  function counter(element, value) {
+    if (element.textContent === String(value)) return;
+    element.textContent = value;
+    motion.play(element, {transform:['translateY(4px)', 'translateY(-1px)', 'none']}, 270);
+  }
+
   let byYear = false;
   function regroup(value) {
     if (byYear === value) return;
@@ -114,7 +154,7 @@
       for (const row of group.querySelectorAll('.yr')) row.hidden = !row.querySelector('.paper:not([hidden])');
     }
     for (const select of [topic, year]) select.parentNode.classList.toggle('active', !!select.value);
-    one('#status').textContent = 'Показано ' + count + ' з ' + papers.length;
+    counter(one('#status'), 'Показано ' + count + ' з ' + papers.length);
     one('.applied').hidden = !(words.length || topic.value || year.value || bookmarks || clips);
     savedChip.hidden = !bookmarks;
     savedOnly.title = bookmarks ? 'Вимкнути фільтр збережених' : 'Показати збережені';
@@ -127,8 +167,10 @@
   const catalog = one('#catalog');
   function filter() {
     const scrolled = catalog.getBoundingClientRect().top < 0;
-    apply();
-    if (scrolled) window.scrollTo(0, window.scrollY + catalog.getBoundingClientRect().top);
+    reflow(() => {
+      apply();
+      if (scrolled) window.scrollTo(0, window.scrollY + catalog.getBoundingClientRect().top);
+    });
   }
   function reset() {
     topic.value = year.value = query.value = '';
@@ -142,25 +184,37 @@
     all('[data-layout]').forEach(b => press(b, b.dataset.layout === value));
   }
   for (const b of all('[data-layout]')) b.addEventListener('click', () => {
-    layout(b.dataset.layout);
+    if (pressed(b)) return;
+    reflow(() => layout(b.dataset.layout));
+    motion.play(b.querySelector('svg'), {transform:['scale(.75)', 'scale(1.12)', 'none']});
     write('layout', b.dataset.layout);
   });
   for (const b of all('#view button')) b.addEventListener('click', () => {
-    regroup(b.dataset.group === 'year');
-    apply();
+    if (pressed(b)) return;
+    const previous = one('#view [aria-pressed=true]').getBoundingClientRect();
+    reflow(() => {
+      regroup(b.dataset.group === 'year');
+      apply();
+    });
+    const current = b.getBoundingClientRect();
+    const origin = 'translateX(' + (previous.left - current.left) + 'px) scaleX(' + previous.width / current.width + ')';
+    motion.play(b.querySelector('.rail'), {transform:[origin,'none']});
   });
   for (const field of [query, topic, year]) field.addEventListener('input', filter);
   one('#reset').addEventListener('click', reset);
   one('#show-all').addEventListener('click', reset);
   video.addEventListener('click', () => {
     press(video, !pressed(video));
+    motion.play(video.querySelector('svg'), {transform:['scale(.76)', 'scale(1.13)', 'none']});
     filter();
   });
   savedOnly.addEventListener('click', () => {
     press(savedOnly, !pressed(savedOnly));
-    apply();
-    catalog.focus({preventScroll:true});
-    window.scrollTo(0, window.scrollY + catalog.getBoundingClientRect().top);
+    reflow(() => {
+      apply();
+      catalog.focus({preventScroll:true});
+      window.scrollTo(0, window.scrollY + catalog.getBoundingClientRect().top);
+    });
   });
   savedChip.addEventListener('click', () => {
     press(savedOnly, false);
@@ -182,11 +236,12 @@
       else saved.add(id);
       write('saved', [...saved].join(','));
       mark(paper);
-      one('#saved-count').textContent = saved.size;
+      counter(one('#saved-count'), saved.size);
+      motion.play(b.querySelector('svg'), {transform:['scale(.68) translateY(3px)', 'scale(1.23) translateY(-1px)', 'none']}, 360);
       if (pressed(savedOnly)) {
         const list = all('.paper:not([hidden]) .save');
         const pos = list.indexOf(b);
-        apply();
+        reflow(apply);
         (list[pos + 1] || list[pos - 1] || one('#show-all')).focus();
       }
     } else if (b.dataset.video) {
@@ -195,13 +250,17 @@
       one('#video-title').textContent = title;
       frame.title = 'Відео до публікації ' + title;
       frame.allow = 'fullscreen; picture-in-picture; encrypted-media';
-      frame.allowFullscreen = true;
       frame.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.video;
       player.replaceChildren(frame);
       viewer.showModal();
+      motion.sync();
+      motion.play(viewer, {transform:['translateY(10px) scale(.97)', 'none']}, 260);
     }
   });
-  viewer.addEventListener('close', () => player.replaceChildren());
+  viewer.addEventListener('close', () => {
+    if (!viewer.open) player.replaceChildren();
+    motion.sync();
+  });
   viewer.addEventListener('click', e => {
     if (e.target === viewer || e.target.closest('button')) viewer.close();
   });
@@ -219,10 +278,12 @@
     window.scrollTo(0, 0);
     savedOnly.focus({preventScroll:true});
   });
-  const observer = new IntersectionObserver(([entry]) => {
-    const past = entry.boundingClientRect.bottom < 1;
-    bar.classList.toggle('pinned', past);
-    topButton.hidden = !past;
-  });
-  observer.observe(one('.intro'));
-})();
+  const placeholder = query.placeholder;
+  const dock = new IntersectionObserver(([entry]) => {
+    const docked = entry.boundingClientRect.bottom <= 80;
+    bar.classList.toggle('docked', docked);
+    topButton.hidden = !docked;
+    query.placeholder = docked ? 'Пошук у каталозі' : placeholder;
+  }, {rootMargin:'-80px 0px 0px'});
+  dock.observe(one('.intro'));
+}

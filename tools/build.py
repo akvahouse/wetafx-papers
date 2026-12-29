@@ -185,8 +185,8 @@ def build():
         'TOPICOPTS': ''.join(f'<option value="{key}">{escape(name)}</option>' for key, name, _ in TOPICS),
         'YEAROPTS': ''.join(f'<option>{year}</option>' for year in YEARS),
         'CSS': (TOOLS / 'style.css').read_text(encoding='utf-8'),
-        'ART': (TOOLS / 'wave.js').read_text(encoding='utf-8'),
-        'JS': (TOOLS / 'catalog.js').read_text(encoding='utf-8'),
+        'JS': '\n'.join((TOOLS / name).read_text(encoding='utf-8') for name in
+                        ('motion.js', 'catalog.js', 'wave.js', 'scenes.js')),
     }
     template = (TOOLS / 'template.html').read_text(encoding='utf-8')
     output = re.sub(r'{{(\w+)}}', lambda m: str(fields[m[1]]), template)

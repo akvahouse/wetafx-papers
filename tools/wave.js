@@ -1,13 +1,11 @@
-/* Original drawing. The cross-sections follow the swell, curl and falling lip.
-   Static droplets are rasterised once. Only the surface spray moves. */
-(() => {
+// Стала частина хвилі складається з поперечних зрізів. Їхні точки
+// розраховуємо один раз для кожного розміру та палітри.
+function initWave(motion) {
   const canvas = document.getElementById('wave');
   const ctx = canvas.getContext('2d');
   if (!ctx) return;
-  const button = document.getElementById('wave-toggle');
-  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  const background = document.createElement('canvas');
-  const ink = background.getContext('2d');
+  const cache = [];
+  let background;
   const {sin, cos, pow, PI} = Math;
   let seed;
   const rand = () => (seed = Math.imul(1664525, seed) + 1013904223 >>> 0) / 4294967296;
@@ -45,15 +43,12 @@
       [tip, edge, tip+9, edge+29, tip+36, edge+32, tip+39, edge+16]
     ];
   }
-  function draw() {
-    const rect = canvas.getBoundingClientRect();
-    if (!rect.width || !rect.height) return;
-    dark = Number(document.documentElement.dataset.theme === 'dark');
-    const pixelRatio = Math.min(devicePixelRatio, 2);
-    width = Math.min(2500, Math.round(rect.width*pixelRatio));
-    height = Math.round(rect.height*pixelRatio);
-    canvas.width = background.width = width;
-    canvas.height = background.height = height;
+  function rasterize() {
+    background = document.createElement('canvas');
+    cache[dark] = background;
+    background.width = width;
+    background.height = height;
+    const ink = background.getContext('2d');
     ink.setTransform(width/900, 0, 0, height/410, 0, 0);
     seed = 11706;
     spray.length = 0;
@@ -118,42 +113,115 @@
       const y=347 + 12*sin(2.2+x/79)+10*cos(x/56)+scatter()*(20+12*rand());
       dot(ink,x,y,size,rand()*.56*clamp(x/250),1+Math.floor(rand()*4));
     }
-    paint();
   }
 
-  let paused = reduced.matches, visible = false, request = 0, elapsed = 0, last = 0;
-  function paint() {
+  const streams = Array.from({length:12}, (_, i) => section(.06 + i*.064));
+  const ripples = [];
+  let time = 0, drift = 0, dirty = true;
+  let lastX = -1000, lastY = -1000;
+  const pointer = {x:0, y:0, power:0};
+
+  // Подія не перехоплює прокручування. Дотик породжує кільце й краплі,
+  // а струмені змінюють напрямок поблизу вказівника.
+  function disturb(event) {
+    if (!motion.enabled() || !event.isPrimary) return;
+    const box = canvas.getBoundingClientRect();
+    const x = (event.clientX-box.left)*900/box.width;
+    const y = (event.clientY-box.top)*410/box.height;
+    pointer.x=x;
+    pointer.y=y;
+    pointer.power=1;
+    const press = event.type === 'pointerdown';
+    if (!press && Math.hypot(x-lastX, y-lastY) < 38) return;
+    lastX=x;
+    lastY=y;
+    if (ripples.length >= 6) ripples.shift();
+    const power = press ? 1 : .54;
+    const drops = [];
+    for (let n=press ? 54 : 18; n>0; n--) {
+      drops.push({dx:scatter()*124, dy:54+rand()*187, r:1+rand()*2.8});
+    }
+    ripples.push({x,y,power,start:time,drops});
+  }
+  canvas.addEventListener('pointerdown', disturb, {passive:true});
+  canvas.addEventListener('pointermove', disturb, {passive:true});
+
+  function currents() {
+    for (const [i, curve] of streams.entries()) {
+      // Кожна доріжка має власну швидкість і піднімається до гребеня.
+      for (let j=0; j<48; j++) {
+        const u = (j/48 + time*(.14+.025*sin(i)) + i*.127) % 1;
+        const pos = u<.5 ? 2*u : 1+(u-.5)*4;
+        const index = Math.floor(pos);
+        const [x1,y1,x2,y2,x3,y3,x4,y4] = curve[index];
+        let x = bezier(x1,x2,x3,x4,pos-index);
+        let y = bezier(y1,y2,y3,y4,pos-index) + 4*sin(u*24+i*5+time*3);
+        const dx = x-pointer.x, dy = y-pointer.y;
+        const push = pointer.power*clamp(1-(dx*dx+dy*dy)/15000);
+        x += dx*push*.8;
+        y += (dy*.7-26)*push;
+        dot(ctx, x, y, 1.3+(j%4)*.46, .84*sin(u*PI), j%3 ? 6 : 3);
+      }
+    }
+    for (let i=ripples.length-1; i>=0; i--) {
+      const {x,y,power,start,drops} = ripples[i];
+      const t = (time-start)/.88;
+      if (t >= 1) { ripples.splice(i,1); continue; }
+      for (let j=0; j<2; j++) {
+        const radius = power*(5+124*(1-(1-t)**2))*(1-j*.26);
+        ctx.beginPath();
+        ctx.ellipse(x, y, radius, radius*.43, -.12, 0, 2*PI);
+        ctx.globalAlpha = power*(1-t)**1.6;
+        ctx.lineWidth = 2.3-j*.7;
+        ctx.strokeStyle = palette[dark][j ? 5 : 2];
+        ctx.stroke();
+      }
+      for (const [j,d] of drops.entries()) {
+        dot(ctx, x+d.dx*power*t, y+power*t*(234*t-d.dy), d.r*power, (1-t)**1.3, j%3 ? 3 : 6);
+      }
+    }
+  }
+
+  function paint(dt) {
+    if (dirty) {
+      const scale = Math.min(devicePixelRatio, 2);
+      const w = Math.min(2500, Math.round(canvas.clientWidth*scale));
+      const h = Math.round(canvas.clientHeight*scale);
+      if (!w || !h) return false;
+      if (width !== w || height !== h) {
+        canvas.width = width = w;
+        canvas.height = height = h;
+        cache.length = 0;
+      }
+      dark = Number(document.documentElement.dataset.theme === 'dark');
+      background = cache[dark];
+      if (!background) rasterize();
+      dirty = false;
+    }
+    time += dt/1000;
+    pointer.power *= Math.exp(-dt/390);
+    drift += (clamp(scrollY/460)*12-drift)*(1-Math.exp(-dt/120));
     ctx.setTransform(1,0,0,1,0,0);
     ctx.clearRect(0,0,width,height);
     ctx.globalAlpha=1;
-    ctx.drawImage(background,0,0);
-    ctx.setTransform(width/900,0,0,height/410,0,0);
-    for(const p of spray) {
-      const t=(p.t+elapsed*(.0002+p.size*.00006))%1;
-      dot(ctx,p.x+t*p.dx,p.y-t*p.dy+t*t*252,p.size*1.22,p.a*sin(t*PI),p.color);
+    const dy=drift+2.2*sin(time*1.45);
+    ctx.setTransform(width/900, 0, 0, height/410, 0, dy*height/410);
+    ctx.drawImage(background,0,0,900,410);
+    for (const p of spray) {
+      const t=(p.t+time*(.28+p.size*.08))%1;
+      dot(ctx,p.x+t*p.dx,p.y-t*p.dy+t*t*252,p.size*1.35,p.a*sin(t*PI),p.color);
     }
+    currents();
+    return true;
   }
-  function tick(now) {
-    if(now-last>=1000/25){
-      elapsed += Math.min(80,now-last);
-      last=now;
-      paint();
-    }
-    request=requestAnimationFrame(tick);
+  const wake = motion.watch(canvas, {draw:paint, leave() {
+    pointer.power = 0;
+    ripples.length = 0;
+  }});
+  function refresh() {
+    dirty = true;
+    wake();
   }
-  function sync() {
-    cancelAnimationFrame(request);
-    const label=paused?'Увімкнути рух хвилі':'Призупинити рух хвилі';
-    button.setAttribute('aria-label',label);
-    button.title=label;
-    button.querySelector('use').setAttribute('href',paused?'#i-run':'#i-pause');
-    if(visible && !paused && !document.hidden) request=requestAnimationFrame(tick);
-  }
-  button.addEventListener('click',()=>{paused=!paused; sync()});
-  reduced.addEventListener('change',()=>{paused=reduced.matches; sync()});
-  document.addEventListener('visibilitychange',sync);
-  new IntersectionObserver(([entry])=>{visible=entry.isIntersecting; sync()}).observe(canvas);
-  new ResizeObserver(draw).observe(canvas);
-  new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
-  sync();
-})();
+  new ResizeObserver(refresh).observe(canvas);
+  new MutationObserver(refresh).observe(document.documentElement, {attributes:true, attributeFilter:['data-theme']});
+}
